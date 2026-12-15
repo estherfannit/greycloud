@@ -4,210 +4,216 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Grey Cloud Outdoors homepage concept B: Earth &amp; Depth</title>
-<meta name="claude:search" content="Homepage design concept for a boulder wall and excavation contractor, option B. A dark, cinematic layout with a hero video placeholder, layered photo cards with parallax, sections that stack as cards while scrolling, a full-screen menu, a project map and a quote form. Website mockup, landing page prototype.">
+<meta name="claude:search" content="Homepage design concept for a boulder wall and excavation contractor, option B. A cinematic, modern layout: full-bleed hero video placeholder inside a rounded frame with a floating pill navigation, layered photo cards with parallax, service cards that stack while scrolling, a bento about grid, a full-screen menu, a project map and a quote form. Website mockup, landing page prototype.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
 :root{
   color-scheme:dark;
-  --ink:#151616; --charcoal:#2B2B2B; --coal:#202222; --line:#3A3F40; --text:#E6EFF1; --muted:#A9B6B9;
-  --cloud:#E6EFF1; --cloud2:#D6EBF0; --cyan:#4ADDFB; --teal:#125663;
-  --display:"Inter Tight","Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
-  --sans:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
-  --wrap:1280px; --hh:84px; --r:14px;
+  --ink:#0F1112; --coal:#1A1D1E; --coal2:#232829; --line:#2E3436; --text:#E6EFF1; --muted:#9DAAAD;
+  --paper:#F3F6F6; --cloud:#E6EFF1; --cyan:#4ADDFB; --teal:#125663;
+  --sans:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif; --mono:"DM Mono",ui-monospace,monospace;
+  --r:26px; --pad:clamp(20px,4vw,56px); --nh:68px;
 }
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:calc(var(--hh) + 40px)}
-body{margin:0;background:var(--ink);color:var(--text);font:400 17px/1.65 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:clip}
+html{scroll-behavior:smooth;scroll-padding-top:100px}
+body{margin:0;background:var(--ink);color:var(--text);font:400 16px/1.65 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:clip}
 body.menu-open{overflow:hidden}
 img{display:block;max-width:100%}
 a{color:inherit}
-.wrap{width:min(var(--wrap),100% - 48px);margin-inline:auto}
+button{font:inherit}
 :focus-visible{outline:2px solid var(--cyan);outline-offset:3px}
-.skip{position:absolute;left:-999px;top:8px;background:var(--cyan);color:var(--ink);padding:8px 14px;z-index:300}
-.skip:focus{left:8px}
-h1,h2,h3{font-family:var(--display);font-weight:700;letter-spacing:-.035em;margin:0;color:#fff}
-.eyebrow{display:inline-flex;align-items:center;gap:10px;font:700 .76rem/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--cyan)}
-.eyebrow::before{content:"";width:14px;height:2px;background:currentColor}
-.concept{background:#000;color:#9FAAAD;font:500 .78rem/1 var(--sans);text-align:center;padding:8px 12px}
-.concept b{color:#fff;font-weight:600}
+.skip{position:absolute;left:-999px;top:8px;background:var(--cyan);color:var(--ink);padding:8px 14px;z-index:300}.skip:focus{left:8px}
+.concept{color:#7E8A8D;font:500 .76rem/1 var(--sans);text-align:center;padding:12px}
+.concept b{color:#fff}
+.site{width:min(1400px,100% - 24px);margin:0 auto 12px;background:var(--paper);border-radius:34px;padding:10px;color:#1F2324}
+h1,h2,h3{font-family:var(--sans);font-weight:500;letter-spacing:-.03em;margin:0}
+.mono{font:500 .72rem/1.35 var(--mono);text-transform:uppercase;letter-spacing:.04em;color:#5E686B}
+.btn{white-space:nowrap;display:inline-flex;align-items:center;justify-content:center;gap:8px;font:600 .9rem/1 var(--sans);text-decoration:none;border-radius:999px;padding:14px 22px;border:1px solid transparent;cursor:pointer;transition:background .25s,color .25s,border-color .25s}
+.btn svg{width:14px;height:14px}
+.btn-cyan{background:var(--cyan);color:var(--ink)}.btn-cyan:hover{background:#8DEBFD}
+.btn-glass{background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.3);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}.btn-glass:hover{background:rgba(255,255,255,.26)}
+.btn-line{border-color:#1F2324;color:#1F2324;background:transparent}.btn-line:hover{background:#1F2324;color:#fff}
+.btn-dark{background:#1F2324;color:#fff}.btn-dark:hover{background:var(--teal)}
+.ph{background:#DCE7EA repeating-linear-gradient(135deg,rgba(255,255,255,.6) 0 2px,transparent 2px 14px);display:grid;place-items:center}
+.ph span{font:600 .78rem/1.3 var(--sans);background:#fff;color:#1F2324;padding:8px 11px;border-radius:999px;text-align:center;max-width:86%}
 
-/* header */
-.site-header{position:sticky;top:0;z-index:80;background:rgba(21,22,22,.86);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid rgba(255,255,255,.08)}
-.hrow{display:flex;align-items:center;gap:26px;height:var(--hh)}
-.logo{background:#fff;border-radius:8px;padding:6px 10px;display:block}
-.logo img{height:46px;width:auto}
-.nav{display:flex;gap:24px;margin-left:auto}
-.nav a{font:500 .92rem/1 var(--sans);text-decoration:none;color:var(--text);opacity:.85;white-space:nowrap;transition:opacity .2s,color .2s}
-.nav a:hover{opacity:1;color:var(--cyan)}
-.btn{white-space:nowrap;display:inline-flex;align-items:center;justify-content:center;gap:10px;font:600 .96rem/1 var(--sans);text-decoration:none;border-radius:8px;padding:17px 26px;border:1.5px solid transparent;cursor:pointer;transition:background .25s,color .25s,border-color .25s}
-.btn-cyan{background:var(--cyan);color:var(--ink)}
-.btn-cyan:hover{background:#8DEBFD}
-.btn-ghost{border-color:rgba(255,255,255,.55);color:#fff;background:transparent}
-.btn-ghost:hover{background:#fff;color:var(--ink)}
-.hbtn{padding:14px 20px}
-.menu-btn{display:inline-flex;align-items:center;gap:10px;background:transparent;border:1.5px solid rgba(255,255,255,.3);color:#fff;border-radius:8px;padding:12px 14px;font:600 .9rem/1 var(--sans);cursor:pointer}
-.menu-btn:hover{border-color:var(--cyan)}
-.burger{width:20px;height:12px;position:relative}
-.burger::before,.burger::after{content:"";position:absolute;left:0;right:0;height:2px;background:currentColor}
+/* floating pill nav */
+.navwrap{position:sticky;top:10px;z-index:80;height:0}
+.nav-bar{position:relative;margin:10px;background:rgba(250,252,252,.92);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-radius:18px;display:flex;align-items:center;gap:18px;height:var(--nh);padding:0 10px 0 14px;box-shadow:0 10px 30px -18px rgba(0,0,0,.4)}
+.logo img{height:40px;width:auto}
+.sep{width:1px;height:22px;background:#CED8DA}
+.nav{display:flex;gap:2px}
+.nav a{font:500 .88rem/1 var(--sans);text-decoration:none;color:#1F2324;padding:10px 12px;border-radius:999px;white-space:nowrap;transition:background .2s}
+.nav a:hover{background:var(--cloud)}
+.nav-r{margin-left:auto;display:flex;gap:8px;align-items:center}
+.menu-btn{display:inline-flex;align-items:center;gap:10px;background:#1F2324;border:0;color:#fff;border-radius:999px;height:46px;padding:0 16px;font-weight:600;font-size:.88rem;cursor:pointer}
+.menu-btn:hover{background:var(--teal)}
+.burger{width:16px;height:10px;position:relative}
+.burger::before,.burger::after{content:"";position:absolute;left:0;right:0;height:2px;background:currentColor;border-radius:2px}
 .burger::before{top:0}.burger::after{bottom:0}
 
 /* full-screen menu */
-.fsm{position:fixed;inset:0;z-index:200;background:var(--ink);display:grid;grid-template-rows:auto 1fr auto;visibility:hidden;opacity:0;transition:opacity .45s,visibility 0s .45s;overflow:auto}
-.fsm::before{content:"";position:absolute;inset:0;background:url(../img/exc-drive.jpg) center/cover;opacity:.16;z-index:-1}
+.fsm{position:fixed;inset:0;z-index:200;background:var(--ink);color:#fff;display:grid;grid-template-rows:auto 1fr auto;visibility:hidden;opacity:0;transition:opacity .45s,visibility 0s .45s;overflow:auto}
+.fsm::before{content:"";position:absolute;inset:0;background:url(../img/exc-drive.jpg) center/cover;opacity:.14;z-index:-1}
 .fsm.open{visibility:visible;opacity:1;transition:opacity .45s}
-.fsm .hrow{width:min(var(--wrap),100% - 48px);margin-inline:auto}
-.fsm nav{display:flex;flex-direction:column;justify-content:center;gap:4px;width:min(var(--wrap),100% - 48px);margin:0 auto;padding:20px 0}
-.fsm nav a{font:700 clamp(2.2rem,6.4vw,5rem)/1.1 var(--display);letter-spacing:-.04em;text-decoration:none;color:#fff;display:flex;align-items:baseline;gap:18px;transform:translateY(24px);opacity:0;transition:transform .6s cubic-bezier(.2,.7,.2,1),opacity .6s,color .2s}
-.fsm nav a span{font:600 .9rem/1 var(--sans);color:var(--cyan);letter-spacing:0}
+.fsm-top{display:flex;align-items:center;gap:10px;padding:20px var(--pad)}
+.fsm-top .logo{background:#fff;border-radius:12px;padding:6px 10px}
+.fsm nav{display:flex;flex-direction:column;justify-content:center;padding:20px var(--pad)}
+.fsm nav a{font:500 clamp(2.2rem,6.4vw,5.2rem)/1.12 var(--sans);letter-spacing:-.045em;text-decoration:none;display:flex;align-items:baseline;gap:18px;transform:translateY(24px);opacity:0;transition:transform .6s cubic-bezier(.2,.7,.2,1),opacity .6s,color .2s}
+.fsm nav a span{font:500 .8rem/1 var(--mono);color:var(--cyan)}
 .fsm nav a:hover{color:var(--cyan)}
 .fsm.open nav a{transform:none;opacity:1}
 .fsm.open nav a:nth-child(2){transition-delay:.05s}.fsm.open nav a:nth-child(3){transition-delay:.1s}.fsm.open nav a:nth-child(4){transition-delay:.15s}.fsm.open nav a:nth-child(5){transition-delay:.2s}
-.fsm-foot{width:min(var(--wrap),100% - 48px);margin:0 auto;padding:28px 0 40px;border-top:1px solid var(--line);display:flex;gap:28px 48px;flex-wrap:wrap;align-items:center}
-.fsm-foot a.big{font:700 clamp(1.5rem,3vw,2.2rem)/1 var(--display);text-decoration:none;color:var(--cyan)}
-.fsm-foot a.mail{color:var(--muted);text-decoration:none}
+.fsm-foot{padding:26px var(--pad) 36px;border-top:1px solid var(--line);display:flex;gap:24px 48px;flex-wrap:wrap;align-items:center}
+.fsm-foot .big{font:500 clamp(1.5rem,3vw,2.3rem)/1 var(--sans);color:var(--cyan);text-decoration:none;letter-spacing:-.03em}
+.fsm-foot .mail{color:var(--muted);text-decoration:none}
 
-/* hero with video placeholder */
-.hero{position:relative;min-height:calc(100svh - var(--hh) - 30px);display:flex;align-items:flex-end;overflow:hidden;isolation:isolate}
-.hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-3;transform:scale(1.08)}
-.hero::before{content:"";position:absolute;inset:0;z-index:-2;background:linear-gradient(180deg,rgba(21,22,22,.55) 0%,rgba(21,22,22,.35) 40%,rgba(21,22,22,.95) 100%),linear-gradient(90deg,rgba(21,22,22,.7),transparent 70%)}
-.vid-label{position:absolute;top:22px;right:24px;font:600 .76rem/1 var(--sans);background:rgba(0,0,0,.55);color:#fff;border:1px solid rgba(255,255,255,.25);padding:8px 11px;border-radius:6px;display:flex;align-items:center;gap:8px}
-.vid-label::before{content:"";width:0;height:0;border-left:8px solid var(--cyan);border-top:5px solid transparent;border-bottom:5px solid transparent}
-.hero-inner{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:48px;align-items:end;padding:120px 0 84px}
-.hero h1{font-size:clamp(2.6rem,6.2vw,5.8rem);line-height:.98;letter-spacing:-.045em;font-weight:800;margin:22px 0 26px}
-.hero p{font-size:1.18rem;color:#D3DDE0;max-width:46ch;margin:0 0 32px}
-.ctas{display:flex;gap:12px;flex-wrap:wrap}
-.layers{position:relative;height:420px}
-.layer{position:absolute;border-radius:12px;overflow:hidden;box-shadow:0 40px 70px -30px rgba(0,0,0,.85);border:1px solid rgba(255,255,255,.12);will-change:transform}
-.layer img{width:100%;height:100%;object-fit:cover}
-.l1{width:72%;aspect-ratio:4/5;right:0;top:0}
-.l2{width:58%;aspect-ratio:4/3;left:0;bottom:0}
-.l-tag{position:absolute;left:12px;bottom:12px;background:rgba(255,255,255,.92);color:var(--charcoal);font:500 .8rem/1 var(--sans);padding:7px 10px;border-radius:6px}
+/* hero */
+.hero{position:relative;border-radius:var(--r);overflow:hidden;min-height:min(880px,calc(100svh - 60px));display:flex;align-items:flex-end;isolation:isolate;color:#fff}
+.hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(8,10,11,.35) 0%,rgba(8,10,11,0) 30%,rgba(8,10,11,.15) 55%,rgba(8,10,11,.82) 100%)}
+.vid-label{position:absolute;top:calc(var(--nh) + 34px);left:var(--pad);font:500 .7rem/1 var(--mono);text-transform:uppercase;background:rgba(0,0,0,.4);border:1px solid rgba(255,255,255,.25);padding:8px 10px;border-radius:999px}
+.hero-body{width:100%;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:40px;align-items:end;padding:0 var(--pad) var(--pad)}
+.hero h1{font-size:clamp(2.6rem,5.8vw,5.4rem);line-height:1;letter-spacing:-.045em;color:#fff}
+.hero-r p{margin:0 0 20px;font-size:1rem;color:#E1E9EB;max-width:40ch}
+.ctas{display:flex;gap:8px;flex-wrap:wrap}
+.pause{position:absolute;right:16px;bottom:16px;width:34px;height:34px;border-radius:10px;border:1px solid rgba(255,255,255,.3);background:rgba(0,0,0,.35);color:#fff;cursor:pointer;display:grid;place-items:center}
+.pause svg{width:12px;height:12px}
 
-/* placeholder */
-.ph{position:relative;background:#2E3436 repeating-linear-gradient(135deg,rgba(74,221,251,.09) 0 2px,transparent 2px 14px);display:grid;place-items:center}
-.ph span{font:600 .8rem/1.3 var(--sans);background:rgba(255,255,255,.94);color:var(--charcoal);padding:9px 12px;border-radius:6px;text-align:center;max-width:82%}
+section{padding:clamp(72px,9vw,120px) var(--pad)}
+.split{display:grid;grid-template-columns:minmax(0,.5fr) minmax(0,1fr);gap:32px;margin-bottom:48px}
+.split h2{font-size:clamp(2rem,3.8vw,3.3rem);line-height:1.08;max-width:20ch}
+.split p.lead{color:#5E686B;margin:18px 0 0;max-width:46ch}
 
-section{padding:120px 0;position:relative}
-.head{display:flex;justify-content:space-between;align-items:end;gap:40px;margin-bottom:52px;flex-wrap:wrap}
-.head h2,.h2{font-size:clamp(2.1rem,4.4vw,3.7rem);line-height:1.02;margin-top:16px}
-.head p{color:var(--muted);max-width:44ch;margin:0;font-size:1.06rem}
+/* layered services intro */
+.layered{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:center;margin-bottom:56px}
+.layer-stack{position:relative;height:440px}
+.ly{position:absolute;border-radius:20px;overflow:hidden;box-shadow:0 40px 60px -34px rgba(0,0,0,.55);will-change:transform;border:5px solid var(--paper)}
+.ly img,.ly .ph{width:100%;height:100%;object-fit:cover}
+.ly1{width:64%;height:78%;left:0;top:0}
+.ly2{width:52%;height:56%;right:0;bottom:0;z-index:2}
+.ly3{width:30%;height:30%;right:18%;top:2%;z-index:1;border-radius:16px}
 
-/* sticky stacking cards */
-.stack{display:grid;gap:40px}
-.scard{position:sticky;top:calc(var(--hh) + 24px);min-height:min(600px,calc(100svh - var(--hh) - 60px));border-radius:var(--r);overflow:hidden;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);background:var(--coal);border:1px solid var(--line);box-shadow:0 -30px 60px -20px rgba(0,0,0,.7);transform-origin:center top}
-.scard:nth-child(2){top:calc(var(--hh) + 48px)}
-.scard .txt{padding:64px 56px;display:flex;flex-direction:column;justify-content:space-between;gap:40px;position:relative;isolation:isolate}
-.scard .txt::before{content:"";position:absolute;inset:0;z-index:-1;opacity:.5;background:radial-gradient(120% 80% at 0% 100%,rgba(18,86,99,.55),transparent 60%)}
-.scard .num{font:700 .9rem/1 var(--sans);color:var(--cyan);letter-spacing:.1em}
-.scard h3{font-size:clamp(2.2rem,4.4vw,3.6rem);line-height:1;margin-bottom:22px}
-.scard p{margin:0;color:#C9D4D7;font-size:1.1rem;max-width:42ch}
-.scard .media{position:relative;overflow:hidden}
-.scard .media > img,.scard .media > .ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.scard .inset{position:absolute;width:44%;aspect-ratio:4/3;left:-12%;bottom:40px;border-radius:10px;overflow:hidden;border:4px solid var(--coal);box-shadow:0 30px 50px -20px rgba(0,0,0,.8);z-index:2}
-.scard .inset img{width:100%;height:100%;object-fit:cover}
-.about-card{background:var(--cloud);color:var(--charcoal);border-color:var(--cloud)}
-.about-card h3,.about-card .h2{color:var(--charcoal)}
-.about-card p{color:#3C4547}
-.about-card .txt::before{background:radial-gradient(120% 80% at 0% 100%,rgba(74,221,251,.3),transparent 60%)}
-.about-card .eyebrow{color:var(--teal)}
-.about-card .inset{border-color:var(--cloud)}
+/* stacking service cards */
+.stack{display:grid;gap:24px}
+.scard{position:sticky;top:96px;min-height:min(560px,calc(100svh - 130px));display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:10px;padding:10px;border-radius:var(--r);background:#fff;box-shadow:0 -24px 50px -30px rgba(0,0,0,.35)}
+.scard:nth-child(2){top:120px;background:#1F2324;color:#E6EFF1}
+.scard .tx{padding:clamp(24px,3vw,44px);display:flex;flex-direction:column;justify-content:space-between;gap:32px}
+.scard h3{font-size:clamp(2rem,3.6vw,3.2rem);line-height:1.02;margin:14px 0 18px}
+.scard p{margin:0;font-size:1.05rem;max-width:42ch;color:#5E686B}
+.scard:nth-child(2) p{color:#AEB9BC}
+.scard:nth-child(2) .mono{color:var(--cyan)}
+.scard .im{border-radius:18px;overflow:hidden;position:relative}
+.scard .im > img,.scard .im > .ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 
-/* projects map (dark) */
-.map-layout{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:24px}
-.map{position:relative;aspect-ratio:6/5;border-radius:var(--r);overflow:hidden;border:1px solid var(--line);background:#1D2122}
+/* projects */
+.projects-wrap{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:10px}
+.map{position:relative;aspect-ratio:6/5;border-radius:20px;overflow:hidden;background:#E9EEEC}
 .map svg{width:100%;height:100%;display:block}
-.map-note{position:absolute;left:14px;bottom:10px;margin:0;font-size:.74rem;color:var(--muted)}
-.pin{position:absolute;width:38px;height:44px;margin:-44px 0 0 -19px;border:0;padding:0;background:none;cursor:pointer;transition:transform .25s}
-.pin svg{width:100%;height:100%;filter:drop-shadow(0 6px 6px rgba(0,0,0,.6))}
+.map-note{position:absolute;left:14px;bottom:12px;margin:0;font:500 .66rem/1 var(--mono);text-transform:uppercase;color:#5E686B;background:rgba(255,255,255,.85);padding:6px 9px;border-radius:999px}
+.pin{position:absolute;width:36px;height:42px;margin:-42px 0 0 -18px;border:0;padding:0;background:none;cursor:pointer;transition:transform .25s}
+.pin svg{width:100%;height:100%;filter:drop-shadow(0 6px 5px rgba(0,0,0,.3))}
 .pin:hover,.pin[aria-pressed=true]{transform:translateY(-4px) scale(1.15);z-index:2}
-.pin[aria-pressed=true] .body{fill:var(--cyan)}
-.pin .tip{position:absolute;left:50%;bottom:calc(100% + 4px);transform:translateX(-50%);background:#fff;color:var(--charcoal);font:600 .74rem/1 var(--sans);padding:6px 9px;border-radius:5px;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .2s}
+.pin[aria-pressed=true] .dot{fill:var(--cyan)}
+.pin .tip{position:absolute;left:50%;bottom:calc(100% + 4px);transform:translateX(-50%);background:#1F2324;color:#fff;font:600 .72rem/1 var(--sans);padding:6px 10px;border-radius:999px;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .2s}
 .pin:hover .tip,.pin:focus-visible .tip,.pin[aria-pressed=true] .tip{opacity:1}
-.pcard{border:1px solid var(--line);border-radius:var(--r);overflow:hidden;background:var(--coal)}
-.pcard .media{aspect-ratio:16/10;overflow:hidden}
-.pcard .media > *{width:100%;height:100%;object-fit:cover}
-.pcard .body{padding:24px 26px 28px}
-.tag{display:inline-block;font:600 .8rem/1 var(--sans);background:rgba(74,221,251,.14);color:var(--cyan);padding:8px 11px;border-radius:6px}
-.pcard h3{font-size:1.35rem;margin:14px 0 6px;letter-spacing:-.02em}
-dl.pso{margin:10px 0 0;display:grid;gap:10px}
-.pso div{display:grid;grid-template-columns:84px minmax(0,1fr);gap:10px;font-size:.93rem;border-top:1px solid var(--line);padding-top:10px}
-.pso dt{font-weight:600;color:#fff}.pso dd{margin:0;color:var(--muted)}
+.pcard{background:#fff;border-radius:20px;padding:8px;display:flex;flex-direction:column}
+.pcard .im{aspect-ratio:16/10;border-radius:14px;overflow:hidden}
+.pcard .im > *{width:100%;height:100%;object-fit:cover}
+.pcard .tx{padding:18px 14px 10px}
+.pcard h3{font-size:1.3rem;margin:12px 0 10px}
+dl.pso{margin:0;display:grid;gap:8px}
+.pso div{display:grid;grid-template-columns:80px minmax(0,1fr);gap:10px;font-size:.9rem;border-top:1px solid #E1EAEC;padding-top:9px}
+.pso dt{font-weight:600}.pso dd{margin:0;color:#5E686B}
 
-/* service areas: numbered cards like the live site */
-.areas{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
-.areas li{background:var(--coal);border:1px solid var(--line);border-radius:12px;padding:26px 22px;display:flex;flex-direction:column;gap:26px;transition:border-color .25s,transform .25s}
-.areas li:hover{border-color:var(--cyan);transform:translateY(-4px)}
-.areas b{font:700 2.2rem/1 var(--display);color:var(--cyan);letter-spacing:-.04em}
-.areas span{font:700 1.15rem/1.2 var(--display);color:#fff}
+/* areas + about stack */
+.areas{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+.areas li{background:#fff;border-radius:18px;padding:22px 20px;display:flex;flex-direction:column;gap:28px;transition:background .25s,color .25s}
+.areas li:hover{background:#1F2324;color:#fff}
+.areas li b{font:500 .74rem/1 var(--mono);color:#5E686B}
+.areas li:hover b{color:var(--cyan)}
+.areas li span{font:500 1.2rem/1.15 var(--sans);letter-spacing:-.02em}
 
-/* reviews: big quote band */
-.reviews-band{background:var(--charcoal)}
-.quote-mark{width:110px;color:var(--cyan);opacity:.9;margin-bottom:28px}
-.reviews{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
-.review{border-top:2px solid var(--cyan);padding:28px 4px 0;display:flex;flex-direction:column;gap:22px;min-height:200px}
-.review p{margin:0;font:600 1.25rem/1.4 var(--display);color:#fff;letter-spacing:-.01em}
-.review small{display:flex;align-items:center;gap:10px;color:var(--muted);font-size:.9rem}
-.review small svg{width:22px;height:22px;background:#fff;border-radius:50%;padding:3px}
+.bento{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr) minmax(0,1fr);grid-template-rows:1fr 1fr;gap:10px;min-height:520px}
+.b-photo{grid-row:1/3;border-radius:20px;overflow:hidden;position:relative}
+.b-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.tile{border-radius:20px;padding:24px;display:flex;flex-direction:column;justify-content:space-between;gap:18px;background:#fff}
+.tile h3{font-size:1.15rem;letter-spacing:-.02em}
+.tile p{margin:4px 0 0;font-size:.88rem;color:#5E686B}
+.tile svg{width:34px;height:34px}
+.t-dark{background:#1F2324;color:#fff}.t-dark p{color:#AEB9BC}
+.t-teal{background:var(--teal);color:#fff}.t-teal p{color:#CFE5EA}
+.t-cyan{background:var(--cyan);color:#0F1112}.t-cyan p{color:#14383F}
+.t-grey{background:#DDE5E7}
+.big{font:500 3.4rem/1 var(--sans);letter-spacing:-.05em}
 
-/* form */
-.cta-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:72px;align-items:start}
-.cta .lead{color:var(--muted);font-size:1.1rem;margin:18px 0 0}
-.contact{margin-top:32px;display:grid;gap:10px;font:700 1.2rem/1.3 var(--display)}
-.contact a{text-decoration:none;width:fit-content;border-bottom:2px solid var(--cyan)}
-form{background:var(--coal);border:1px solid var(--line);border-radius:16px;padding:40px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 22px}
+/* reviews */
+.reviews{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.review{background:#fff;border-radius:20px;padding:26px;min-height:240px;display:flex;flex-direction:column;justify-content:space-between;gap:18px}
+.review p{margin:0;font-size:1.08rem;letter-spacing:-.01em}
+.review .who{display:flex;align-items:center;gap:12px;font-size:.88rem;color:#5E686B}
+.review .who svg{width:30px;height:30px;padding:5px;border-radius:50%;background:var(--paper)}
+
+/* quote */
+.quote{background:#1F2324;border-radius:var(--r);color:#E6EFF1;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:48px}
+.quote h2{color:#fff;font-size:clamp(2.1rem,4vw,3.4rem);line-height:1.05;margin-top:16px}
+.quote .mono{color:var(--cyan)}
+.quote .lead{color:#AEB9BC;margin:16px 0 0;max-width:40ch}
+.contact{display:grid;gap:8px;margin-top:28px;font:500 1.3rem/1.3 var(--sans)}
+.contact a{text-decoration:none;width:fit-content;border-bottom:1px solid var(--cyan)}
+form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 14px}
 .field{display:grid;gap:8px}.full{grid-column:1/-1}
-label{font:600 .86rem/1 var(--sans);color:#fff}
-input,select,textarea{font:400 16px/1.4 var(--sans);color:#fff;background:#151818;border:1px solid var(--line);border-radius:8px;padding:14px;width:100%}
+label{font:500 .7rem/1 var(--mono);text-transform:uppercase;letter-spacing:.04em;color:#AEB9BC}
+input,select,textarea{font:400 16px/1.4 var(--sans);color:#fff;background:#2A3031;border:1px solid #394143;border-radius:14px;padding:14px 16px;width:100%}
 input:focus,select:focus,textarea:focus{outline:none;border-color:var(--cyan);box-shadow:0 0 0 3px rgba(74,221,251,.25)}
-textarea{min-height:120px;resize:vertical}
+textarea{min-height:130px;resize:vertical}
 
-footer{background:#0E0F0F;color:#9FAAAD;padding:80px 0 60px;font-size:.93rem}
-.fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:40px}
-footer h4{font:700 .76rem/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:#fff;margin:0 0 16px}
+footer{padding:var(--pad) var(--pad) 28px;font-size:.9rem;color:#5E686B}
+.fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:32px}
+footer h4{font:500 .7rem/1 var(--mono);text-transform:uppercase;letter-spacing:.06em;color:#1F2324;margin:0 0 16px}
 footer ul{list-style:none;margin:0;padding:0;display:grid;gap:9px}
-footer a{text-decoration:none}footer a:hover{color:var(--cyan)}
-.copy{margin-top:56px;padding-top:24px;border-top:1px solid #262A2B;font-size:.84rem}
+footer a{text-decoration:none}footer a:hover{color:var(--teal)}
+.copy{margin:44px 0 0;padding-top:20px;border-top:1px solid #DCE5E7;font-size:.82rem}
 
-@media(min-width:961px){
-  .stack2 #areas{position:sticky;top:calc(var(--hh) + 24px);padding-bottom:80px}
-  .stack2 #about{z-index:2}
-  .stack2 .about-card{box-shadow:0 -40px 80px -20px rgba(0,0,0,.8)}
+@media(min-width:1021px){
+  .stack2{position:relative}
+  .stack2 #areas{position:sticky;top:90px}
+  .stack2 #about{position:relative;z-index:2;background:var(--paper);border-radius:var(--r);box-shadow:0 -40px 60px -40px rgba(0,0,0,.35)}
 }
-@media(max-width:1180px){.nav{display:none}}
-@media(max-width:960px){
-  .hero-inner,.map-layout,.cta-grid{grid-template-columns:1fr;gap:36px}
-  .layers{height:300px}
-  .scard{grid-template-columns:1fr;position:relative;top:auto!important;min-height:0}
-  .scard .media{aspect-ratio:16/10;order:-1}
-  .scard .inset{display:none}
-  .scard .txt{padding:36px 28px}
+@media(max-width:1180px){.nav a{padding:10px 8px;font-size:.84rem}}
+@media(max-width:1080px){.nav,.sep{display:none}}
+@media(max-width:1020px){
+  .hero-body,.split,.layered,.projects-wrap,.quote{grid-template-columns:1fr}
+  .layer-stack{height:340px}
+  .scard{position:relative;top:auto!important;grid-template-columns:1fr;min-height:0}
+  .scard .im{aspect-ratio:16/10;order:-1}
   .areas{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .bento{grid-template-columns:1fr 1fr;grid-template-rows:auto}
+  .b-photo{grid-column:1/-1;grid-row:auto;min-height:300px}
   .reviews{grid-template-columns:1fr}
   .fgrid{grid-template-columns:1fr 1fr}
 }
 @media(max-width:640px){
-  :root{--hh:68px}
-  body{font-size:16px}
-  .wrap,.fsm .hrow,.fsm nav,.fsm-foot{width:calc(100% - 32px)}
-  .hrow{gap:10px}
-  .logo{padding:4px 7px}.logo img{height:36px}
-  .hrow .hbtn{margin-left:auto;padding:12px 12px;font-size:.84rem}
-  .menu-btn{padding:11px 11px}.menu-btn .lbl{display:none}
-  .hero-inner{padding:80px 0 56px}
-  .layers{display:none}
-  .ctas .btn{flex:1;padding-inline:14px}
-  section{padding:80px 0}
-  form{grid-template-columns:1fr;padding:24px}
+  :root{--nh:60px}
+  .site{width:100%;border-radius:0;padding:8px}
+  .nav-bar{margin:6px;gap:8px;padding:0 6px 0 10px}
+  .logo img{height:32px}
+  .nav-r .btn{padding:12px 14px;font-size:.82rem}
+  .menu-btn{height:42px;padding:0 13px}.menu-btn .lbl{display:none}
+  .ctas .btn{flex:1}
+  .layer-stack{height:260px}
+  .pause{top:calc(var(--nh) + 26px);bottom:auto;right:14px}
+  .vid-label{right:56px}
+  .bento{grid-template-columns:1fr}
+  form{grid-template-columns:1fr}
   .fgrid{grid-template-columns:1fr}
-  .vid-label{right:auto;left:16px;top:16px}
 }
 @media(prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   *,*::before,*::after{animation:none!important;transition:none!important}
-  .layer{transform:none!important}
-  .hero video{transform:none}
+  .ly{transform:none!important}
 }
 </style>
 </head>
@@ -215,9 +221,11 @@ footer a{text-decoration:none}footer a:hover{color:var(--cyan)}
 <a class="skip" href="#main">Skip to content</a>
 <div class="concept">Homepage concept <b>B · Earth &amp; Depth</b> · design mockup for review</div>
 
-<header class="site-header" id="top">
-  <div class="wrap hrow">
-    <a class="logo" href="#top" aria-label="Grey Cloud Outdoors home"><img src="../img/logo.png" alt="Grey Cloud Outdoors" width="93" height="46"></a>
+<div class="site">
+<div class="navwrap">
+  <header class="nav-bar" id="top">
+    <a class="logo" href="#top" aria-label="Grey Cloud Outdoors home"><img src="../img/logo.png" alt="Grey Cloud Outdoors" width="81" height="40"></a>
+    <span class="sep" aria-hidden="true"></span>
     <nav class="nav" aria-label="Primary">
       <a href="#boulder-walls">Boulder Walls</a>
       <a href="#excavation">Excavation &amp; Drainage</a>
@@ -225,16 +233,18 @@ footer a{text-decoration:none}footer a:hover{color:var(--cyan)}
       <a href="#areas">Service Areas</a>
       <a href="#about">About</a>
     </nav>
-    <a class="btn btn-cyan hbtn" href="#quote">Request a Quote</a>
-    <button class="menu-btn" id="menu-open" aria-haspopup="dialog" aria-controls="fsm" aria-label="Open menu"><span class="burger" aria-hidden="true"></span><span class="lbl" aria-hidden="true">Menu</span></button>
-  </div>
-</header>
+    <div class="nav-r">
+      <a class="btn btn-cyan" href="#quote">Request a Quote</a>
+      <button class="menu-btn" id="menu-open" aria-haspopup="dialog" aria-controls="fsm" aria-label="Open menu"><span class="burger" aria-hidden="true"></span><span class="lbl" aria-hidden="true">Menu</span></button>
+    </div>
+  </header>
+</div>
 
 <div class="fsm" id="fsm" role="dialog" aria-modal="true" aria-label="Site menu">
-  <div class="hrow">
-    <a class="logo" href="#top" aria-label="Grey Cloud Outdoors home"><img src="../img/logo.png" alt="Grey Cloud Outdoors" width="93" height="46"></a>
-    <a class="btn btn-cyan hbtn" href="#quote" style="margin-left:auto">Request a Quote</a>
-    <button class="menu-btn" id="menu-close">Close</button>
+  <div class="fsm-top">
+    <a class="logo" href="#top" aria-label="Grey Cloud Outdoors home"><img src="../img/logo.png" alt="Grey Cloud Outdoors" width="81" height="40"></a>
+    <a class="btn btn-cyan" href="#quote" style="margin-left:auto">Request a Quote</a>
+    <button class="menu-btn" id="menu-close" style="background:#2A3031">Close</button>
   </div>
   <nav aria-label="Menu">
     <a href="#boulder-walls"><span>01</span>Boulder Walls</a>
@@ -251,210 +261,176 @@ footer a{text-decoration:none}footer a:hover{color:var(--cyan)}
 
 <main id="main">
   <section class="hero" aria-labelledby="hero-title" style="padding:0">
-    <video id="hero-video" muted loop playsinline preload="none" poster="../img/estate.jpg" aria-hidden="true"></video>
-    <span class="vid-label">[Hero video placeholder: slow, muted project footage]</span>
-    <div class="wrap hero-inner">
-      <div>
-        <span class="eyebrow">Twin Cities east metro</span>
-        <h1 id="hero-title">Boulder walls and excavation built for large properties.</h1>
+    <video id="hero-video" muted loop playsinline preload="none" poster="../img/exc-drive.jpg" aria-hidden="true"></video>
+    <span class="vid-label">[Hero video placeholder · slow, muted project footage]</span>
+    <div class="hero-body">
+      <h1 id="hero-title">Boulder walls and excavation built for large properties.</h1>
+      <div class="hero-r">
         <p>Owner-led hardscape and drainage work across the Twin Cities east metro, from a builder with 35 years in the field.</p>
         <div class="ctas">
-          <a class="btn btn-cyan" href="#quote">Request a Quote</a>
-          <a class="btn btn-ghost" href="#projects">View Projects</a>
+          <a class="btn btn-cyan" href="#quote">Request a Quote <svg viewBox="0 0 14 14" aria-hidden="true"><path d="M2 7h10M8 3l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a>
+          <a class="btn btn-glass" href="#projects">View Projects <svg viewBox="0 0 14 14" aria-hidden="true"><path d="M2 7h10M8 3l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a>
         </div>
       </div>
-      <div class="layers" aria-hidden="true">
-        <div class="layer l1" data-depth="-0.12"><img src="../img/boulders.jpg" alt=""><span class="l-tag">Boulder Walls</span></div>
-        <div class="layer l2" data-depth="0.08"><img src="../img/exc-grade.jpg" alt=""><span class="l-tag">Excavation &amp; Drainage</span></div>
-      </div>
     </div>
+    <button class="pause" id="pause" aria-label="Pause background video"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 2h2v8H3zM7 2h2v8H7z" fill="currentColor"/></svg></button>
   </section>
 
   <section id="services" aria-labelledby="services-title">
-    <div class="wrap">
-      <div class="head"><div><span class="eyebrow">Services</span><h2 id="services-title">Boulder walls and excavation &amp; drainage.</h2></div></div>
-      <div class="stack">
-        <article class="scard" id="boulder-walls">
-          <div class="txt">
-            <span class="num">01 / 02</span>
-            <div><h3>Boulder Walls</h3><p>Natural boulder retaining walls designed for the slope, soil and scale of your property. When a segmental or block wall is the better solution, we'll build that instead.</p></div>
-            <a class="btn btn-cyan" href="#quote" style="width:fit-content">Request a Quote</a>
-          </div>
-          <div class="media">
-            <div class="ph" role="img" aria-label="Placeholder for a boulder wall project photo"><span>[Boulder wall project photo]</span></div>
-            <div class="inset" data-depth="-0.05"><img src="../img/boulders.jpg" alt="Natural boulders set along a sloped lawn" loading="lazy" width="1400" height="1050"></div>
-          </div>
-        </article>
-        <article class="scard" id="excavation">
-          <div class="txt">
-            <span class="num">02 / 02</span>
-            <div><h3>Excavation &amp; Drainage</h3><p>Excavation and drainage solutions for failed walls, water problems and new construction site prep.</p></div>
-            <a class="btn btn-cyan" href="#quote" style="width:fit-content">Request a Quote</a>
-          </div>
-          <div class="media">
-            <img src="../img/exc-drive.jpg" alt="A freshly graded driveway on a large property" loading="lazy" width="1400" height="1050">
-            <div class="inset" data-depth="-0.05"><img src="../img/exc-pool.jpg" alt="Excavation underway beside a backyard pool" loading="lazy" width="1400" height="1050"></div>
-          </div>
-        </article>
+    <div class="layered">
+      <div>
+        <p class="mono">Services</p>
+        <h2 id="services-title" style="font-size:clamp(2rem,3.8vw,3.3rem);line-height:1.08;margin-top:16px">Boulder walls and excavation &amp; drainage.</h2>
+        <p style="color:#5E686B;margin:18px 0 0;max-width:46ch">Owner-led hardscape and drainage work across the Twin Cities east metro.</p>
       </div>
+      <div class="layer-stack" aria-hidden="true">
+        <div class="ly ly1" data-depth="-0.06"><img src="../img/exc-grade.jpg" alt=""></div>
+        <div class="ly ly3" data-depth="-0.14"><img src="../img/wall-layout.jpg" alt=""></div>
+        <div class="ly ly2" data-depth="0.08"><img src="../img/boulders.jpg" alt=""></div>
+      </div>
+    </div>
+    <div class="stack">
+      <article class="scard" id="boulder-walls">
+        <div class="tx">
+          <div><p class="mono">01 / Boulder Walls</p><h3>Boulder Walls</h3><p>Natural boulder retaining walls designed for the slope, soil and scale of your property. When a segmental or block wall is the better solution, we'll build that instead.</p></div>
+          <a class="btn btn-dark" href="#quote" style="width:fit-content">Request a Quote</a>
+        </div>
+        <div class="im"><div class="ph" role="img" aria-label="Placeholder for a boulder wall project photo"><span>[Boulder wall project photo]</span></div></div>
+      </article>
+      <article class="scard" id="excavation">
+        <div class="tx">
+          <div><p class="mono">02 / Excavation &amp; Drainage</p><h3>Excavation &amp; Drainage</h3><p>Excavation and drainage solutions for failed walls, water problems and new construction site prep.</p></div>
+          <a class="btn btn-cyan" href="#quote" style="width:fit-content">Request a Quote</a>
+        </div>
+        <div class="im"><img src="../img/exc-pool.jpg" alt="Excavation underway beside a backyard pool" loading="lazy" width="1400" height="1050"></div>
+      </article>
     </div>
   </section>
 
-  <section id="projects" aria-labelledby="projects-title" style="padding-top:40px">
-    <div class="wrap">
-      <div class="head">
-        <div><span class="eyebrow">Projects</span><h2 id="projects-title">Projects across the east metro</h2></div>
-        <p>Explore completed work on the map. Each project shows the problem, the solution and the outcome.</p>
-      </div>
-      <div class="map-layout">
-        <div class="map" id="map"></div>
-        <article class="pcard" id="pcard" aria-live="polite"></article>
-      </div>
+  <section id="projects" aria-labelledby="projects-title" style="padding-top:20px">
+    <div class="split">
+      <p class="mono">Projects</p>
+      <div><h2 id="projects-title">Projects across the east metro</h2><p class="lead">Explore completed work on the map. Each project shows the problem, the solution and the outcome.</p></div>
+    </div>
+    <div class="projects-wrap">
+      <div class="map" id="map"></div>
+      <article class="pcard" id="pcard" aria-live="polite"></article>
     </div>
   </section>
 
   <div class="stack2">
-  <section id="areas" aria-labelledby="areas-title" style="padding-top:0">
-    <div class="wrap">
-      <div class="head"><div><span class="eyebrow">Service Areas</span><h2 id="areas-title">Twin Cities east metro</h2></div></div>
+    <section id="areas" aria-labelledby="areas-title" style="padding-top:20px">
+      <div class="split" style="margin-bottom:32px">
+        <p class="mono">Service Areas</p>
+        <h2 id="areas-title">Twin Cities east metro</h2>
+      </div>
       <ol class="areas" id="area-list"></ol>
-    </div>
-  </section>
+    </section>
 
-  <section id="about" aria-labelledby="about-title" style="padding-top:0">
-    <div class="wrap">
-      <article class="scard about-card" style="position:relative;top:auto">
-        <div class="txt">
-          <span class="eyebrow">About</span>
-          <div><h2 id="about-title" class="h2" style="margin:0 0 22px">Selective by design</h2>
-          <p>Tyler Schulke has 35 years of experience in hardscape and excavation. Grey Cloud Outdoors takes on a limited number of projects each season, so every job gets the owner's direct attention from first call to final walkthrough.</p></div>
-          <a class="btn" href="#quote" style="width:fit-content;background:var(--charcoal);color:#fff">Request a Quote</a>
-        </div>
-        <div class="media">
-          <img src="../img/team.jpg" alt="The Grey Cloud Outdoors team beside the company trailer" loading="lazy" width="1400" height="1050">
-          <div class="inset" data-depth="-0.05"><img src="../img/wall-layout.jpg" alt="A retaining wall under construction" loading="lazy" width="1000" height="1333"></div>
-        </div>
-      </article>
-    </div>
-  </section>
+    <section id="about" aria-labelledby="about-title">
+      <div class="split">
+        <p class="mono">About</p>
+        <div><h2 id="about-title">Selective by design</h2><p class="lead">Tyler Schulke has 35 years of experience in hardscape and excavation. Grey Cloud Outdoors takes on a limited number of projects each season, so every job gets the owner's direct attention from first call to final walkthrough.</p></div>
+      </div>
+      <div class="bento">
+        <div class="b-photo"><img src="../img/team.jpg" alt="The Grey Cloud Outdoors team beside the company trailer" loading="lazy" width="1400" height="1050"></div>
+        <div class="tile t-teal"><span class="big">35</span><div><h3>Years of experience</h3><p>In hardscape and excavation.</p></div></div>
+        <div class="tile t-grey"><svg viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="12" r="6" fill="none" stroke="#1F2324" stroke-width="1.6"/><path d="M6 30c1.5-6 6-9 11-9s9.5 3 11 9" fill="none" stroke="#1F2324" stroke-width="1.6"/></svg><div><h3>Owner-led</h3><p>Every job gets the owner's direct attention.</p></div></div>
+        <div class="tile t-dark"><svg viewBox="0 0 34 34" aria-hidden="true"><rect x="5" y="7" width="24" height="22" rx="3" fill="none" stroke="#4ADDFB" stroke-width="1.6"/><path d="M5 14h24M12 4v6M22 4v6" stroke="#4ADDFB" stroke-width="1.6"/></svg><div><h3>A limited number of projects</h3><p>Taken on each season.</p></div></div>
+        <div class="tile t-cyan"><svg viewBox="0 0 34 34" aria-hidden="true"><path d="M5 26c6-1 8-8 12-8s6 7 12 8" fill="none" stroke="#0F1112" stroke-width="1.6"/><circle cx="17" cy="10" r="3" fill="none" stroke="#0F1112" stroke-width="1.6"/></svg><div><h3>From first call</h3><p>To final walkthrough, with the owner on every job.</p></div></div>
+      </div>
+    </section>
   </div>
 
-  <section class="reviews-band" id="reviews" aria-labelledby="reviews-title">
-    <div class="wrap">
-      <svg class="quote-mark" viewBox="0 0 160 110" aria-hidden="true"><path fill="currentColor" d="M10 0h48v66c0 26-18 42-44 44l-2-16c14-3 22-11 22-24H10zM96 0h48v66c0 26-18 42-44 44l-2-16c14-3 22-11 22-24H96z"/></svg>
-      <div class="head" style="margin-bottom:40px"><div><span class="eyebrow">Reviews</span><h2 id="reviews-title">From Google reviews</h2></div></div>
-      <div class="reviews" id="reviews-list"></div>
-    </div>
+  <section id="reviews" aria-labelledby="reviews-title" style="padding-top:20px">
+    <div class="split" style="margin-bottom:32px"><p class="mono">Reviews</p><h2 id="reviews-title">From Google reviews</h2></div>
+    <div class="reviews" id="reviews-list"></div>
   </section>
 
-  <section class="cta" id="quote" aria-labelledby="quote-title">
-    <div class="wrap cta-grid">
-      <div>
-        <span class="eyebrow">Request a Quote</span>
-        <h2 id="quote-title" class="h2">Let's talk about your project.</h2>
-        <p class="lead">Send a few details and Tyler will follow up personally by phone or email.</p>
-        <div class="contact"><a href="tel:+16513210004">(651) 321-0004</a><a href="mailto:tyler@greycloudoutdoors.com">tyler@greycloudoutdoors.com</a></div>
-      </div>
-      <form id="form">
-        <div class="field"><label for="f-name">Name</label><input id="f-name" autocomplete="name"></div>
-        <div class="field"><label for="f-email">Email</label><input id="f-email" type="email" autocomplete="email"></div>
-        <div class="field"><label for="f-phone">Phone</label><input id="f-phone" type="tel" autocomplete="tel"></div>
-        <div class="field"><label for="f-city">Property city</label><input id="f-city" autocomplete="address-level2"></div>
-        <div class="field full"><label for="f-type">Project type</label><select id="f-type"><option>Boulder wall</option><option>Excavation &amp; drainage</option><option>Other</option></select></div>
-        <div class="field full"><label for="f-details">Project details</label><textarea id="f-details"></textarea></div>
-        <div class="full"><button class="btn btn-cyan" type="submit">Request a Quote</button></div>
-      </form>
+  <section class="quote" id="quote" aria-labelledby="quote-title">
+    <div>
+      <p class="mono">Request a Quote</p>
+      <h2 id="quote-title">Let's talk about your project.</h2>
+      <p class="lead">Send a few details and Tyler will follow up personally by phone or email.</p>
+      <div class="contact"><a href="tel:+16513210004">(651) 321-0004</a><a href="mailto:tyler@greycloudoutdoors.com" style="font-size:1rem;color:#AEB9BC">tyler@greycloudoutdoors.com</a></div>
     </div>
+    <form id="form">
+      <div class="field"><label for="f-name">Name</label><input id="f-name" autocomplete="name"></div>
+      <div class="field"><label for="f-email">Email</label><input id="f-email" type="email" autocomplete="email"></div>
+      <div class="field"><label for="f-phone">Phone</label><input id="f-phone" type="tel" autocomplete="tel"></div>
+      <div class="field"><label for="f-city">Property city</label><input id="f-city" autocomplete="address-level2"></div>
+      <div class="field full"><label for="f-type">Project type</label><select id="f-type"><option>Boulder wall</option><option>Excavation &amp; drainage</option><option>Other</option></select></div>
+      <div class="field full"><label for="f-details">Project details</label><textarea id="f-details"></textarea></div>
+      <div class="full"><button class="btn btn-cyan" type="submit">Request a Quote</button></div>
+    </form>
   </section>
 </main>
 
 <footer>
-  <div class="wrap">
-    <div class="fgrid">
-      <div><a class="logo" href="#top" style="width:fit-content"><img src="../img/logo.png" alt="Grey Cloud Outdoors" width="93" height="46" loading="lazy"></a><p style="margin:16px 0 0">greycloudoutdoors.com</p></div>
-      <div><h4>Contact</h4><ul><li><a href="tel:+16513210004">(651) 321-0004</a></li><li><a href="mailto:tyler@greycloudoutdoors.com">tyler@greycloudoutdoors.com</a></li></ul></div>
-      <div><h4>Service Areas</h4><ul id="f-areas"></ul></div>
-      <div><h4>Navigate</h4><ul><li><a href="#boulder-walls">Boulder Walls</a></li><li><a href="#excavation">Excavation &amp; Drainage</a></li><li><a href="#projects">Projects</a></li><li><a href="#areas">Service Areas</a></li><li><a href="#about">About</a></li><li><a href="#quote">Request a Quote</a></li></ul></div>
-    </div>
-    <p class="copy">© 2026 Grey Cloud Outdoors</p>
+  <div class="fgrid">
+    <div><img src="../img/logo.png" alt="Grey Cloud Outdoors" width="81" height="40" loading="lazy" style="height:44px;width:auto"><p style="margin:14px 0 0">greycloudoutdoors.com</p></div>
+    <div><h4>Contact</h4><ul><li><a href="tel:+16513210004">(651) 321-0004</a></li><li><a href="mailto:tyler@greycloudoutdoors.com">tyler@greycloudoutdoors.com</a></li></ul></div>
+    <div><h4>Service Areas</h4><ul id="f-areas"></ul></div>
+    <div><h4>Navigate</h4><ul><li><a href="#boulder-walls">Boulder Walls</a></li><li><a href="#excavation">Excavation &amp; Drainage</a></li><li><a href="#projects">Projects</a></li><li><a href="#areas">Service Areas</a></li><li><a href="#about">About</a></li><li><a href="#quote">Request a Quote</a></li></ul></div>
   </div>
+  <p class="copy">© 2026 Grey Cloud Outdoors</p>
 </footer>
+</div>
 
 <script>
 {
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const AREAS = ['Cottage Grove','Woodbury','White Bear Lake','Dellwood','North Oaks'];
-  document.getElementById('area-list').innerHTML = AREAS.map((a,i)=>'<li><b>0'+(i+1)+'.</b><span>'+a+'</span></li>').join('');
+  document.getElementById('area-list').innerHTML = AREAS.map((a,i)=>'<li><b>0'+(i+1)+'</b><span>'+a+'</span></li>').join('');
   document.getElementById('f-areas').innerHTML = AREAS.map(a=>'<li>'+a+'</li>').join('');
   const G = '<svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#4285F4" d="M45 24.5c0-1.6-.1-3.1-.4-4.5H24v8.5h11.8a10 10 0 0 1-4.4 6.6v5.5h7.1c4.2-3.8 6.5-9.5 6.5-16.1z"/><path fill="#34A853" d="M24 46c5.9 0 10.9-2 14.5-5.4l-7.1-5.5c-2 1.3-4.5 2.1-7.4 2.1-5.7 0-10.5-3.8-12.2-9H4.5v5.7A22 22 0 0 0 24 46z"/><path fill="#FBBC05" d="M11.8 28.2a13 13 0 0 1 0-8.4v-5.7H4.5a22 22 0 0 0 0 19.8z"/><path fill="#EA4335" d="M24 10.8c3.2 0 6.1 1.1 8.4 3.3l6.3-6.3A22 22 0 0 0 4.5 14.1l7.3 5.7c1.7-5.2 6.5-9 12.2-9z"/></svg>';
-  document.getElementById('reviews-list').innerHTML = [0,1,2].map(()=>'<article class="review"><p>[Curated Google review – boulder wall or excavation project]</p><small>'+G+'[Reviewer name] · Google review</small></article>').join('');
+  document.getElementById('reviews-list').innerHTML = [0,1,2].map(()=>'<article class="review"><p>[Curated Google review – boulder wall or excavation project]</p><span class="who">'+G+'[Reviewer name] · Google review</span></article>').join('');
 
-  /* map (dark styling) */
-  const roads = ['M0 288L600 282','M70 60C200 52 400 60 470 110C510 150 492 250 476 330','M150 0C152 120 148 220 160 290','M0 175L470 168','M150 400C250 380 380 390 476 330','M200 300C280 340 360 400 430 500'];
-  document.getElementById('map').innerHTML =
-    '<svg viewBox="0 0 600 500" aria-hidden="true"><rect width="600" height="500" fill="#1D2122"/>'+
-    '<g fill="#232A2A"><path d="M20 60C60 30 110 40 120 80S80 150 40 140 0 90 20 60Z"/><path d="M380 30C430 10 500 40 495 85S430 140 395 120 350 50 380 30Z"/><path d="M440 330C490 310 540 340 530 390S470 440 440 420 400 350 440 330Z"/><path d="M250 200C290 185 330 205 325 235S285 270 255 260 225 215 250 200Z"/></g>'+
-    '<g fill="#173B42"><path d="M282 96C300 78 342 80 352 102S344 148 318 152 268 128 282 96Z"/><ellipse cx="200" cy="145" rx="14" ry="9"/><ellipse cx="410" cy="250" rx="12" ry="8"/></g>'+
-    '<g fill="none" stroke="#173B42" stroke-linecap="round"><path stroke-width="14" d="M0 215C50 230 90 285 135 292C180 300 205 350 245 395C290 445 340 470 400 500"/><path stroke-width="11" d="M590 0C578 80 598 160 584 240C572 320 594 400 580 500"/></g>'+
-    '<g fill="none" stroke="#343A3B" stroke-width="4" stroke-linecap="round">'+roads.map(d=>'<path d="'+d+'"/>').join('')+'</g>'+
-    '<g font-family="Inter,sans-serif" font-size="11" font-weight="600" fill="#6E7B7E" letter-spacing=".08em"><text x="62" y="262">ST. PAUL</text><text x="150" y="350" transform="rotate(48 150 350)">MISSISSIPPI RIVER</text><text x="566" y="210" transform="rotate(-90 566 210)">ST. CROIX RIVER</text></g></svg>'+
+  const roads=['M0 288L600 282','M70 60C200 52 400 60 470 110C510 150 492 250 476 330','M150 0C152 120 148 220 160 290','M0 175L470 168','M150 400C250 380 380 390 476 330','M200 300C280 340 360 400 430 500'];
+  const map=document.getElementById('map'), card=document.getElementById('pcard');
+  map.innerHTML='<svg viewBox="0 0 600 500" aria-hidden="true"><rect width="600" height="500" fill="#E9EEEC"/>'+
+    '<g fill="#D9E7D1"><path d="M20 60C60 30 110 40 120 80S80 150 40 140 0 90 20 60Z"/><path d="M380 30C430 10 500 40 495 85S430 140 395 120 350 50 380 30Z"/><path d="M440 330C490 310 540 340 530 390S470 440 440 420 400 350 440 330Z"/></g>'+
+    '<g fill="#BFE2EE"><path d="M282 96C300 78 342 80 352 102S344 148 318 152 268 128 282 96Z"/><ellipse cx="200" cy="145" rx="14" ry="9"/></g>'+
+    '<g fill="none" stroke="#BFE2EE" stroke-linecap="round"><path stroke-width="14" d="M0 215C50 230 90 285 135 292C180 300 205 350 245 395C290 445 340 470 400 500"/><path stroke-width="11" d="M590 0C578 80 598 160 584 240C572 320 594 400 580 500"/></g>'+
+    '<g fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round">'+roads.map(d=>'<path d="'+d+'"/>').join('')+'</g>'+
+    '<g font-family="DM Mono,monospace" font-size="11" fill="#8A9599"><text x="62" y="262">ST. PAUL</text><text x="150" y="350" transform="rotate(48 150 350)">MISSISSIPPI RIVER</text><text x="566" y="210" transform="rotate(-90 566 210)">ST. CROIX RIVER</text></g></svg>'+
     '<p class="map-note">Illustrative map · generalized locations</p>';
-  const P = [
+  const P=[
     {area:'North Oaks',type:'Boulder wall',x:140,y:72},
     {area:'White Bear Lake',type:'Excavation & drainage',x:258,y:112,img:'exc-grade.jpg',alt:'Excavation and grading on an open site'},
     {area:'Dellwood',type:'Boulder wall',x:382,y:74},
     {area:'Woodbury',type:'Excavation & drainage',x:392,y:318,img:'exc-pool.jpg',alt:'Excavation underway beside a backyard pool'},
     {area:'Cottage Grove',type:'Excavation & drainage',x:432,y:432,img:'clearing.jpg',alt:'A cleared and graded site'}
   ];
-  const map = document.getElementById('map'), card = document.getElementById('pcard');
-  const pins = P.map((p,i)=>{
-    const b=document.createElement('button'); b.className='pin'; b.style.left=(p.x/6)+'%'; b.style.top=(p.y/5)+'%';
-    b.setAttribute('aria-label','Sample project, '+p.type+', '+p.area+' area'); b.setAttribute('aria-pressed','false');
-    b.innerHTML='<svg viewBox="0 0 38 44" aria-hidden="true"><path class="body" d="M19 43S4 28 4 17a15 15 0 0 1 30 0c0 11-15 26-15 26z" fill="#fff"/><circle cx="19" cy="17" r="6" fill="#151616"/></svg><span class="tip">'+p.area+'</span>';
-    b.addEventListener('click',()=>select(i)); map.appendChild(b); return b;
-  });
-  function select(i){
-    const p=P[i]; pins.forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)));
-    const media = p.img ? '<img src="../img/'+p.img+'" alt="'+p.alt+'">' : '<div class="ph" role="img" aria-label="Placeholder for a boulder wall project photo"><span>[Boulder wall project photo]</span></div>';
-    card.innerHTML='<div class="media">'+media+'</div><div class="body"><span class="tag">'+p.type.replace('&','&amp;')+'</span><h3>[Sample project] · '+p.area+' area</h3><dl class="pso"><div><dt>Problem</dt><dd>[Sample project] One line on the site problem.</dd></div><div><dt>Solution</dt><dd>[Sample project] One line on the work done.</dd></div><div><dt>Outcome</dt><dd>[Sample project] One line on the result.</dd></div></dl></div>';
-  }
+  const pins=P.map((p,i)=>{const b=document.createElement('button');b.className='pin';b.style.left=(p.x/6)+'%';b.style.top=(p.y/5)+'%';
+    b.setAttribute('aria-label','Sample project, '+p.type+', '+p.area+' area');b.setAttribute('aria-pressed','false');
+    b.innerHTML='<svg viewBox="0 0 38 44" aria-hidden="true"><path d="M19 43S4 28 4 17a15 15 0 0 1 30 0c0 11-15 26-15 26z" fill="#1F2324"/><circle class="dot" cx="19" cy="17" r="6" fill="#fff"/></svg><span class="tip">'+p.area+'</span>';
+    b.addEventListener('click',()=>select(i));map.appendChild(b);return b;});
+  function select(i){const p=P[i];pins.forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)));
+    const media=p.img?'<img src="../img/'+p.img+'" alt="'+p.alt+'">':'<div class="ph" role="img" aria-label="Placeholder for a boulder wall project photo"><span>[Boulder wall project photo]</span></div>';
+    card.innerHTML='<div class="im">'+media+'</div><div class="tx"><p class="mono" style="margin:0">'+p.type.replace('&','&amp;')+'</p><h3>[Sample project] · '+p.area+' area</h3><dl class="pso"><div><dt>Problem</dt><dd>[Sample project] One line on the site problem.</dd></div><div><dt>Solution</dt><dd>[Sample project] One line on the work done.</dd></div><div><dt>Outcome</dt><dd>[Sample project] One line on the result.</dd></div></dl></div>';}
   select(0);
 
   /* full-screen menu */
-  const fsm=document.getElementById('fsm'), openBtn=document.getElementById('menu-open'), closeBtn=document.getElementById('menu-close');
-  const main=document.getElementById('main');
-  function setMenu(open){
-    fsm.classList.toggle('open',open); document.body.classList.toggle('menu-open',open);
-    openBtn.setAttribute('aria-expanded',String(open));
-    main.inert = open;
-    (open?closeBtn:openBtn).focus();
-  }
-  openBtn.addEventListener('click',()=>setMenu(true));
-  closeBtn.addEventListener('click',()=>setMenu(false));
+  const fsm=document.getElementById('fsm'),openBtn=document.getElementById('menu-open'),closeBtn=document.getElementById('menu-close'),main=document.getElementById('main');
+  function setMenu(open){fsm.classList.toggle('open',open);document.body.classList.toggle('menu-open',open);openBtn.setAttribute('aria-expanded',String(open));main.inert=open;(open?closeBtn:openBtn).focus();}
+  openBtn.addEventListener('click',()=>setMenu(true));closeBtn.addEventListener('click',()=>setMenu(false));
   fsm.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>setMenu(false)));
-  document.addEventListener('keydown',e=>{
-    if(!fsm.classList.contains('open')) return;
-    if(e.key==='Escape') setMenu(false);
-    if(e.key==='Tab'){
-      const f=[...fsm.querySelectorAll('a,button')]; const first=f[0], last=f[f.length-1];
-      if(e.shiftKey && document.activeElement===first){e.preventDefault();last.focus();}
-      else if(!e.shiftKey && document.activeElement===last){e.preventDefault();first.focus();}
-    }
-  });
+  document.addEventListener('keydown',e=>{if(!fsm.classList.contains('open'))return;if(e.key==='Escape')setMenu(false);
+    if(e.key==='Tab'){const f=[...fsm.querySelectorAll('a,button')],first=f[0],last=f[f.length-1];
+      if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus();}else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus();}}});
 
-  /* hero video: plays only when motion is allowed (placeholder has no source yet) */
-  const vid=document.getElementById('hero-video');
-  if(reduce) vid.removeAttribute('autoplay'); else { vid.autoplay=true; vid.play().catch(()=>{}); }
+  /* hero video (placeholder: no source yet) */
+  const vid=document.getElementById('hero-video'),pause=document.getElementById('pause');
+  let playing=!reduce;
+  if(playing){vid.autoplay=true;vid.play().catch(()=>{});}
+  const setPause=()=>{pause.setAttribute('aria-label',(playing?'Pause':'Play')+' background video');pause.innerHTML=playing?'<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 2h2v8H3zM7 2h2v8H7z" fill="currentColor"/></svg>':'<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 2l7 4-7 4z" fill="currentColor"/></svg>';};
+  setPause();pause.addEventListener('click',()=>{playing=!playing;playing?vid.play().catch(()=>{}):vid.pause();setPause();});
 
   /* parallax layers */
   const layers=[...document.querySelectorAll('[data-depth]')];
-  if(!reduce && layers.length){
-    let ticking=false;
-    const update=()=>{ ticking=false;
-      layers.forEach(el=>{ const r=el.getBoundingClientRect(); const c=r.top+r.height/2-innerHeight/2; el.style.transform='translate3d(0,'+(c*parseFloat(el.dataset.depth)).toFixed(1)+'px,0)'; });
-    };
-    addEventListener('scroll',()=>{ if(!ticking){ticking=true;requestAnimationFrame(update);} },{passive:true}); update();
-  }
+  if(!reduce&&layers.length){let t=false;const up=()=>{t=false;layers.forEach(el=>{const r=el.parentElement.getBoundingClientRect();const c=r.top+r.height/2-innerHeight/2;el.style.transform='translate3d(0,'+(c*parseFloat(el.dataset.depth)).toFixed(1)+'px,0)';});};
+    addEventListener('scroll',()=>{if(!t){t=true;requestAnimationFrame(up);}},{passive:true});up();}
   document.getElementById('form').addEventListener('submit',e=>e.preventDefault());
 }
 </script>
