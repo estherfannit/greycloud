@@ -1,6 +1,6 @@
 # Grey Cloud Outdoors homepage concepts
 
-Three homepage design options for Grey Cloud Outdoors, built as client presentation mockups. Each option is a single self-contained HTML file with no build step.
+Three homepage design options for Grey Cloud Outdoors, a family-owned hardscape company in the Twin Cities, built as client presentation mockups. Each option is a single self-contained HTML file with no build step.
 
 | Option | Feel | Features |
 | --- | --- | --- |
@@ -16,8 +16,14 @@ Open `index.html` (or any `a/`, `b/`, `c/` page) in a browser. The pages load fo
 
 Photos and the logo in `img/` come from the client's current site. Spots without a suitable photo use labeled placeholders, such as `[Boulder wall project photo]`.
 
+## Content
+
+The pages use the copy, services, project titles and photos from the client's current site (greycloudoutdoors.com): paver patios, outdoor fire features, retaining walls, hardscape design and build, outdoor living spaces, land clearing and excavation.
+
 ## Open items for review
 
-- Phone number: the live site lists (651) 321-3439; the brief and these mockups use (651) 321-0004.
-- Project map pins, project details and reviews are placeholders marked `[Sample project]` or `[Curated Google review …]`.
-- The short lines under each timeline step in Option C are drafted from the approved copy and need client sign-off.
+- Two of the three reviews are sample text, labeled "Sample review". The first review (Annemarie Nemo) is quoted from the live site.
+- Project photos are the closest matches from the client's homepage, not always the exact project shown.
+- The Outdoor Fire Features photo and the custom patio project summary are placeholders.
+- The service area list is based on the cities on the client's project map. Confirm with the client.
+- Option B's hero video needs real footage. The page shows a still photo until then.

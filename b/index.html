@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Grey Cloud Outdoors homepage concept B: Earth &amp; Depth</title>
-<meta name="claude:search" content="Homepage design concept for a boulder wall and excavation contractor, option B. A cinematic, modern layout: full-bleed hero video placeholder inside a rounded frame with a floating pill navigation, layered photo cards with parallax, service cards that stack while scrolling, a bento about grid, a full-screen menu, a project map and a quote form. Website mockup, landing page prototype.">
+<meta name="claude:search" content="Homepage design concept for a paver patio, retaining wall and hardscape contractor, option B. A cinematic, modern layout: full-bleed hero video placeholder inside a rounded frame with a floating pill navigation, layered photo cards with parallax, featured service cards that stack while scrolling, a bento about grid, a full-screen menu, a project map and a quote form. Website mockup, landing page prototype.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -215,6 +215,45 @@ footer a{text-decoration:none}footer a:hover{color:var(--teal)}
   *,*::before,*::after{animation:none!important;transition:none!important}
   .ly{transform:none!important}
 }
+
+/* content refresh */
+.scard:nth-child(3){top:144px;background:var(--teal);color:#fff}
+.scard:nth-child(3) p{color:#CFE5EA}
+.scard:nth-child(3) .mono{color:var(--cyan)}
+.mini{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:24px}
+.mini a{background:#fff;border-radius:20px;padding:8px 8px 20px;text-decoration:none;display:flex;flex-direction:column;gap:14px;transition:background .25s,color .25s}
+.mini a:hover{background:#1F2324;color:#fff}
+.mini a:hover p{color:#AEB9BC}
+.mini .im{aspect-ratio:4/3;border-radius:14px;overflow:hidden}
+.mini .im > *{width:100%;height:100%;object-fit:cover}
+.mini h3{font-size:1.2rem;padding:0 10px}
+.mini p{margin:0;padding:0 10px;font-size:.9rem;color:#5E686B}
+.call-btn{display:inline-flex}
+.call-btn svg{width:15px;height:15px}
+.pcard .ex{margin:0 0 12px;color:#5E686B;font-size:.94rem}
+.tags{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:4px}
+.tag{font:500 .66rem/1 var(--mono);text-transform:uppercase;background:var(--cloud);padding:6px 9px;border-radius:999px}
+.plink{font-weight:600;font-size:.88rem}
+.pnav{display:flex;gap:8px;padding:6px 14px 12px;align-items:center;margin-top:auto}
+.pnav button{width:40px;height:40px;border-radius:50%;border:1px solid #DCE5E7;background:#fff;cursor:pointer;font-size:1rem}
+.pnav button:hover{background:#1F2324;color:#fff}
+.pnav span{margin-left:auto;font:500 .72rem/1 var(--mono);color:#5E686B}
+.ba{display:grid;grid-template-columns:1fr 1fr;gap:4px;height:100%}
+.ba figure{margin:0;position:relative;overflow:hidden}
+.ba img{width:100%;height:100%;object-fit:cover}
+.ba figcaption{position:absolute;left:8px;top:8px;background:#fff;font:500 .62rem/1 var(--mono);text-transform:uppercase;padding:6px 8px;border-radius:999px}
+.stars{color:#F5B301;letter-spacing:2px}
+.review .who > span{display:grid;line-height:1.3}
+.review .who b{color:#1F2324}
+.review .who small{font-size:.8rem}
+.review.real{background:#1F2324;color:#fff}
+.review.real .who b{color:#fff}.review.real .who small{color:#AEB9BC}
+.sample{font-style:normal;font:500 .62rem/1 var(--mono);text-transform:uppercase;background:var(--cloud);color:var(--teal);padding:3px 6px;border-radius:999px}
+.areas li span{font-size:1.05rem}
+@media(max-width:1180px){.call-btn{display:none}}
+@media(max-width:1020px){.mini{grid-template-columns:1fr 1fr}.areas{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.mini{grid-template-columns:1fr}}
+
 </style>
 </head>
 <body>
@@ -227,13 +266,13 @@ footer a{text-decoration:none}footer a:hover{color:var(--teal)}
     <a class="logo" href="#top" aria-label="Grey Cloud Outdoors home"><img src="../img/logo.png" alt="Grey Cloud Outdoors" width="81" height="40"></a>
     <span class="sep" aria-hidden="true"></span>
     <nav class="nav" aria-label="Primary">
-      <a href="#boulder-walls">Boulder Walls</a>
-      <a href="#excavation">Excavation &amp; Drainage</a>
+      <a href="#services">Services</a>
       <a href="#projects">Projects</a>
-      <a href="#areas">Service Areas</a>
       <a href="#about">About</a>
+      <a href="#reviews">Reviews</a>
     </nav>
     <div class="nav-r">
+      <a class="btn btn-line call-btn" href="tel:+16513213439"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>Call us</a>
       <a class="btn btn-cyan" href="#quote">Request a Quote</a>
       <button class="menu-btn" id="menu-open" aria-haspopup="dialog" aria-controls="fsm" aria-label="Open menu"><span class="burger" aria-hidden="true"></span><span class="lbl" aria-hidden="true">Menu</span></button>
     </div>
@@ -247,70 +286,56 @@ footer a{text-decoration:none}footer a:hover{color:var(--teal)}
     <button class="menu-btn" id="menu-close" style="background:#2A3031">Close</button>
   </div>
   <nav aria-label="Menu">
-    <a href="#boulder-walls"><span>01</span>Boulder Walls</a>
-    <a href="#excavation"><span>02</span>Excavation &amp; Drainage</a>
-    <a href="#projects"><span>03</span>Projects</a>
-    <a href="#areas"><span>04</span>Service Areas</a>
-    <a href="#about"><span>05</span>About</a>
+    <a href="#services"><span>01</span>Services</a>
+    <a href="#projects"><span>02</span>Projects</a>
+    <a href="#areas"><span>03</span>Service Areas</a>
+    <a href="#about"><span>04</span>About</a>
+    <a href="#reviews"><span>05</span>Reviews</a>
   </nav>
   <div class="fsm-foot">
-    <a class="big" href="tel:+16513210004">(651) 321-0004</a>
+    <a class="big" href="tel:+16513213439">(651) 321-3439</a>
     <a class="mail" href="mailto:tyler@greycloudoutdoors.com">tyler@greycloudoutdoors.com</a>
   </div>
 </div>
 
 <main id="main">
   <section class="hero" aria-labelledby="hero-title" style="padding:0">
-    <video id="hero-video" muted loop playsinline preload="none" poster="../img/exc-drive.jpg" aria-hidden="true"></video>
+    <video id="hero-video" muted loop playsinline preload="none" poster="../img/pool-wall.jpg" aria-hidden="true"></video>
     <span class="vid-label">[Hero video placeholder · slow, muted project footage]</span>
     <div class="hero-body">
-      <h1 id="hero-title">Boulder walls and excavation built for large properties.</h1>
+      <h1 id="hero-title">Paver Patios &amp; Retaining Walls Built for Minnesota Homes</h1>
       <div class="hero-r">
-        <p>Owner-led hardscape and drainage work across the Twin Cities east metro, from a builder with 35 years in the field.</p>
+        <p>Transform your outdoor space with family-owned expertise. We specialize in paver patios and retaining walls built for Minnesota’s climate and long-term performance.</p>
         <div class="ctas">
           <a class="btn btn-cyan" href="#quote">Request a Quote <svg viewBox="0 0 14 14" aria-hidden="true"><path d="M2 7h10M8 3l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a>
           <a class="btn btn-glass" href="#projects">View Projects <svg viewBox="0 0 14 14" aria-hidden="true"><path d="M2 7h10M8 3l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a>
         </div>
       </div>
     </div>
-    <button class="pause" id="pause" aria-label="Pause background video"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 2h2v8H3zM7 2h2v8H7z" fill="currentColor"/></svg></button>
+    <button class="pause" id="pause" aria-label="Pause background video"></button>
   </section>
 
   <section id="services" aria-labelledby="services-title">
     <div class="layered">
       <div>
-        <p class="mono">Services</p>
-        <h2 id="services-title" style="font-size:clamp(2rem,3.8vw,3.3rem);line-height:1.08;margin-top:16px">Boulder walls and excavation &amp; drainage.</h2>
-        <p style="color:#5E686B;margin:18px 0 0;max-width:46ch">Owner-led hardscape and drainage work across the Twin Cities east metro.</p>
+        <p class="mono">— Our Top Services</p>
+        <h2 id="services-title" style="font-size:clamp(2rem,3.8vw,3.3rem);line-height:1.08;margin-top:16px">Expert Landscaping Services</h2>
+        <p style="color:#5E686B;margin:18px 0 0;max-width:46ch">Transform your outdoor space with family-owned expertise, built for Minnesota’s climate and long-term performance.</p>
       </div>
       <div class="layer-stack" aria-hidden="true">
-        <div class="ly ly1" data-depth="-0.06"><img src="../img/exc-grade.jpg" alt=""></div>
-        <div class="ly ly3" data-depth="-0.14"><img src="../img/wall-layout.jpg" alt=""></div>
-        <div class="ly ly2" data-depth="0.08"><img src="../img/boulders.jpg" alt=""></div>
+        <div class="ly ly1" data-depth="-0.06"><img src="../img/patio-oval.jpg" alt=""></div>
+        <div class="ly ly3" data-depth="-0.14"><img src="../img/wall-garden2.jpg" alt=""></div>
+        <div class="ly ly2" data-depth="0.08"><img src="../img/walkway.jpg" alt="" style="object-position:center 70%"></div>
       </div>
     </div>
-    <div class="stack">
-      <article class="scard" id="boulder-walls">
-        <div class="tx">
-          <div><p class="mono">01 / Boulder Walls</p><h3>Boulder Walls</h3><p>Natural boulder retaining walls designed for the slope, soil and scale of your property. When a segmental or block wall is the better solution, we'll build that instead.</p></div>
-          <a class="btn btn-dark" href="#quote" style="width:fit-content">Request a Quote</a>
-        </div>
-        <div class="im"><div class="ph" role="img" aria-label="Placeholder for a boulder wall project photo"><span>[Boulder wall project photo]</span></div></div>
-      </article>
-      <article class="scard" id="excavation">
-        <div class="tx">
-          <div><p class="mono">02 / Excavation &amp; Drainage</p><h3>Excavation &amp; Drainage</h3><p>Excavation and drainage solutions for failed walls, water problems and new construction site prep.</p></div>
-          <a class="btn btn-cyan" href="#quote" style="width:fit-content">Request a Quote</a>
-        </div>
-        <div class="im"><img src="../img/exc-pool.jpg" alt="Excavation underway beside a backyard pool" loading="lazy" width="1400" height="1050"></div>
-      </article>
-    </div>
+    <div class="stack" id="stack"></div>
+    <div class="mini" id="mini"></div>
   </section>
 
   <section id="projects" aria-labelledby="projects-title" style="padding-top:20px">
     <div class="split">
       <p class="mono">Projects</p>
-      <div><h2 id="projects-title">Projects across the east metro</h2><p class="lead">Explore completed work on the map. Each project shows the problem, the solution and the outcome.</p></div>
+      <div><h2 id="projects-title">Explore the diverse range of projects we've catered to</h2><p class="lead">Discover where our projects have made an impact.</p></div>
     </div>
     <div class="projects-wrap">
       <div class="map" id="map"></div>
@@ -322,7 +347,7 @@ footer a{text-decoration:none}footer a:hover{color:var(--teal)}
     <section id="areas" aria-labelledby="areas-title" style="padding-top:20px">
       <div class="split" style="margin-bottom:32px">
         <p class="mono">Service Areas</p>
-        <h2 id="areas-title">Twin Cities east metro</h2>
+        <h2 id="areas-title">Minneapolis, Woodbury and the east metro</h2>
       </div>
       <ol class="areas" id="area-list"></ol>
     </section>
@@ -330,36 +355,36 @@ footer a{text-decoration:none}footer a:hover{color:var(--teal)}
     <section id="about" aria-labelledby="about-title">
       <div class="split">
         <p class="mono">About</p>
-        <div><h2 id="about-title">Selective by design</h2><p class="lead">Tyler Schulke has 35 years of experience in hardscape and excavation. Grey Cloud Outdoors takes on a limited number of projects each season, so every job gets the owner's direct attention from first call to final walkthrough.</p></div>
+        <div><h2 id="about-title">About Grey Cloud Outdoors</h2><p class="lead" style="max-width:62ch">At Grey Cloud Outdoors, we're a family-owned team passionate about creating outdoor beauty since 2021. With 35 years of combined expertise, our mission is to enhance the natural surroundings of Minneapolis and Woodbury homes. We pride ourselves on dedication, integrity, and sustainable practices, which we instill in every project. Through our work, we not only beautify but strengthen community bonds. Our involvement with local organizations reflects our commitment to the places we serve.</p></div>
       </div>
       <div class="bento">
         <div class="b-photo"><img src="../img/team.jpg" alt="The Grey Cloud Outdoors team beside the company trailer" loading="lazy" width="1400" height="1050"></div>
-        <div class="tile t-teal"><span class="big">35</span><div><h3>Years of experience</h3><p>In hardscape and excavation.</p></div></div>
-        <div class="tile t-grey"><svg viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="12" r="6" fill="none" stroke="#1F2324" stroke-width="1.6"/><path d="M6 30c1.5-6 6-9 11-9s9.5 3 11 9" fill="none" stroke="#1F2324" stroke-width="1.6"/></svg><div><h3>Owner-led</h3><p>Every job gets the owner's direct attention.</p></div></div>
-        <div class="tile t-dark"><svg viewBox="0 0 34 34" aria-hidden="true"><rect x="5" y="7" width="24" height="22" rx="3" fill="none" stroke="#4ADDFB" stroke-width="1.6"/><path d="M5 14h24M12 4v6M22 4v6" stroke="#4ADDFB" stroke-width="1.6"/></svg><div><h3>A limited number of projects</h3><p>Taken on each season.</p></div></div>
-        <div class="tile t-cyan"><svg viewBox="0 0 34 34" aria-hidden="true"><path d="M5 26c6-1 8-8 12-8s6 7 12 8" fill="none" stroke="#0F1112" stroke-width="1.6"/><circle cx="17" cy="10" r="3" fill="none" stroke="#0F1112" stroke-width="1.6"/></svg><div><h3>From first call</h3><p>To final walkthrough, with the owner on every job.</p></div></div>
+        <div class="tile t-teal"><span class="big">35</span><div><h3>Years of combined expertise</h3><p>Enhancing Minneapolis and Woodbury homes.</p></div></div>
+        <div class="tile t-grey"><svg viewBox="0 0 34 34" aria-hidden="true"><path d="M5 16 17 6l12 10v13H5z" fill="none" stroke="#1F2324" stroke-width="1.6" stroke-linejoin="round"/><path d="M14 29v-7h6v7" fill="none" stroke="#1F2324" stroke-width="1.6"/></svg><div><h3>Family-owned</h3><p>Creating outdoor beauty since 2021.</p></div></div>
+        <div class="tile t-dark"><svg viewBox="0 0 34 34" aria-hidden="true"><path d="M17 4l3.5 8 8.5.8-6.4 5.6 1.9 8.4L17 22.4 9.5 26.8l1.9-8.4L5 12.8l8.5-.8z" fill="none" stroke="#4ADDFB" stroke-width="1.6" stroke-linejoin="round"/></svg><div><h3>Dedication and integrity</h3><p>Sustainable practices in every project.</p></div></div>
+        <div class="tile t-cyan"><svg viewBox="0 0 34 34" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="#0F1112" stroke-width="1.6"/><circle cx="23" cy="12" r="4" fill="none" stroke="#0F1112" stroke-width="1.6"/><path d="M4 28c1-5 4.5-7 8-7s7 2 8 7M20 21.4c1-.3 2-.4 3-.4 3.5 0 7 2 8 7" fill="none" stroke="#0F1112" stroke-width="1.6"/></svg><div><h3>Community</h3><p>Involved with local organizations in the places we serve.</p></div></div>
       </div>
     </section>
   </div>
 
   <section id="reviews" aria-labelledby="reviews-title" style="padding-top:20px">
-    <div class="split" style="margin-bottom:32px"><p class="mono">Reviews</p><h2 id="reviews-title">From Google reviews</h2></div>
+    <div class="split" style="margin-bottom:32px"><p class="mono">Reviews</p><div><h2 id="reviews-title">Why Locals Trust Us</h2><p class="lead">Read their stories of transformation and craftsmanship</p></div></div>
     <div class="reviews" id="reviews-list"></div>
   </section>
 
   <section class="quote" id="quote" aria-labelledby="quote-title">
     <div>
       <p class="mono">Request a Quote</p>
-      <h2 id="quote-title">Let's talk about your project.</h2>
-      <p class="lead">Send a few details and Tyler will follow up personally by phone or email.</p>
-      <div class="contact"><a href="tel:+16513210004">(651) 321-0004</a><a href="mailto:tyler@greycloudoutdoors.com" style="font-size:1rem;color:#AEB9BC">tyler@greycloudoutdoors.com</a></div>
+      <h2 id="quote-title">Transform Your Outdoor Space Today!</h2>
+      <p class="lead">Contact Grey Cloud Outdoors at (651) 321-3439 for expert landscaping in Minneapolis. Start enhancing your home now!</p>
+      <div class="contact"><a href="tel:+16513213439">(651) 321-3439</a><a href="mailto:tyler@greycloudoutdoors.com" style="font-size:1rem;color:#AEB9BC">tyler@greycloudoutdoors.com</a></div>
     </div>
     <form id="form">
       <div class="field"><label for="f-name">Name</label><input id="f-name" autocomplete="name"></div>
       <div class="field"><label for="f-email">Email</label><input id="f-email" type="email" autocomplete="email"></div>
       <div class="field"><label for="f-phone">Phone</label><input id="f-phone" type="tel" autocomplete="tel"></div>
       <div class="field"><label for="f-city">Property city</label><input id="f-city" autocomplete="address-level2"></div>
-      <div class="field full"><label for="f-type">Project type</label><select id="f-type"><option>Boulder wall</option><option>Excavation &amp; drainage</option><option>Other</option></select></div>
+      <div class="field full"><label for="f-type">Project type</label><select id="f-type"><option>Paver patio</option><option>Retaining wall</option><option>Outdoor fire feature</option><option>Outdoor living space</option><option>Hardscape design and build</option><option>Land clearing</option><option>Excavation</option><option>Other</option></select></div>
       <div class="field full"><label for="f-details">Project details</label><textarea id="f-details"></textarea></div>
       <div class="full"><button class="btn btn-cyan" type="submit">Request a Quote</button></div>
     </form>
@@ -368,10 +393,10 @@ footer a{text-decoration:none}footer a:hover{color:var(--teal)}
 
 <footer>
   <div class="fgrid">
-    <div><img src="../img/logo.png" alt="Grey Cloud Outdoors" width="81" height="40" loading="lazy" style="height:44px;width:auto"><p style="margin:14px 0 0">greycloudoutdoors.com</p></div>
-    <div><h4>Contact</h4><ul><li><a href="tel:+16513210004">(651) 321-0004</a></li><li><a href="mailto:tyler@greycloudoutdoors.com">tyler@greycloudoutdoors.com</a></li></ul></div>
+    <div><img src="../img/logo.png" alt="Grey Cloud Outdoors" width="81" height="40" loading="lazy" style="height:44px;width:auto"><p style="margin:14px 0 0">Family-owned since 2021.<br>greycloudoutdoors.com</p></div>
+    <div><h4>Contact</h4><ul><li><a href="tel:+16513213439">(651) 321-3439</a></li><li><a href="mailto:tyler@greycloudoutdoors.com">tyler@greycloudoutdoors.com</a></li></ul></div>
     <div><h4>Service Areas</h4><ul id="f-areas"></ul></div>
-    <div><h4>Navigate</h4><ul><li><a href="#boulder-walls">Boulder Walls</a></li><li><a href="#excavation">Excavation &amp; Drainage</a></li><li><a href="#projects">Projects</a></li><li><a href="#areas">Service Areas</a></li><li><a href="#about">About</a></li><li><a href="#quote">Request a Quote</a></li></ul></div>
+    <div><h4>Navigate</h4><ul><li><a href="#services">Services</a></li><li><a href="#projects">Projects</a></li><li><a href="#about">About</a></li><li><a href="#reviews">Reviews</a></li><li><a href="#quote">Request a Quote</a></li></ul></div>
   </div>
   <p class="copy">© 2026 Grey Cloud Outdoors</p>
 </footer>
@@ -379,37 +404,76 @@ footer a{text-decoration:none}footer a:hover{color:var(--teal)}
 
 <script>
 {
-  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const AREAS = ['Cottage Grove','Woodbury','White Bear Lake','Dellwood','North Oaks'];
-  document.getElementById('area-list').innerHTML = AREAS.map((a,i)=>'<li><b>0'+(i+1)+'</b><span>'+a+'</span></li>').join('');
-  document.getElementById('f-areas').innerHTML = AREAS.map(a=>'<li>'+a+'</li>').join('');
-  const G = '<svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#4285F4" d="M45 24.5c0-1.6-.1-3.1-.4-4.5H24v8.5h11.8a10 10 0 0 1-4.4 6.6v5.5h7.1c4.2-3.8 6.5-9.5 6.5-16.1z"/><path fill="#34A853" d="M24 46c5.9 0 10.9-2 14.5-5.4l-7.1-5.5c-2 1.3-4.5 2.1-7.4 2.1-5.7 0-10.5-3.8-12.2-9H4.5v5.7A22 22 0 0 0 24 46z"/><path fill="#FBBC05" d="M11.8 28.2a13 13 0 0 1 0-8.4v-5.7H4.5a22 22 0 0 0 0 19.8z"/><path fill="#EA4335" d="M24 10.8c3.2 0 6.1 1.1 8.4 3.3l6.3-6.3A22 22 0 0 0 4.5 14.1l7.3 5.7c1.7-5.2 6.5-9 12.2-9z"/></svg>';
-  document.getElementById('reviews-list').innerHTML = [0,1,2].map(()=>'<article class="review"><p>[Curated Google review – boulder wall or excavation project]</p><span class="who">'+G+'[Reviewer name] · Google review</span></article>').join('');
 
+const GCO = {
+  areas: ['Woodbury','Cottage Grove','St. Paul','St Paul Park','Maplewood','Oakdale','Lake Elmo','White Bear Lake','Mahtomedi','Afton'],
+  services: [
+    {id:'paver-patios', t:'Paver Patios', d:'Transform your backyard with a long-lasting, stylish paver patio.', img:'patio-fence.jpg', alt:'An L-shaped paver patio beside a cedar fence'},
+    {id:'fire-features', t:'Outdoor Fire Features', d:'Add warmth and elegance with a custom outdoor fire feature.', ph:'Outdoor fire feature photo'},
+    {id:'retaining-walls', t:'Retaining Walls', d:'Enhance your landscape with durable, stylish, expertly crafted retaining walls.', img:'pool-wall.jpg', alt:'A block retaining wall above a paver pool deck'},
+    {id:'hardscape', t:'Hardscape Design and Build', d:'Transform your outdoor space into a dreamscape with expert craftsmanship.', img:'walkway.jpg', alt:'A herringbone paver walkway along a retaining wall'},
+    {id:'outdoor-living', t:'Outdoor Living Spaces', d:'Elevate your backyard into a beautiful and usable retreat today.', img:'outdoor-living.jpg', alt:'A paver patio with a gazebo and stepping stones'},
+    {id:'land-clearing', t:'Land Clearing', d:'Clear land effortlessly for development with speed and precision.', img:'clearing.jpg', alt:'A cleared and graded wooded lot'},
+    {id:'excavation', t:'Excavation', d:'Professional, precise groundwork to prepare your site for success.', img:'exc-trench.jpg', alt:'Excavation and grading on a sloped site'}
+  ],
+  projects: [
+    {t:'Hex Paver Patio Install in Woodbury', area:'Woodbury', k:['patio','living'], tags:['Paver Patios','Outdoor Living Spaces'], ex:'This one had a lot going on - nearly 390 square feet of new patio, a full landscape bed overhaul, and a rock bed border…', img:'patio-fence2.jpg', alt:'A finished paver patio beside a fenced yard', x:392, y:318},
+    {t:'Retaining Wall Rebuild in St. Paul', area:'St. Paul', k:['wall'], tags:['Retaining Walls'], ex:'Minnesota winters and salty roads can wreak havoc on retaining walls. This was exactly the case in a…', img:'wall-after.jpg', alt:'A rebuilt block retaining wall along an alley', before:'wall-before.jpg', x:92, y:262},
+    {t:'Garden and Landscaping Bed Upgrades in Cottage Grove', area:'Cottage Grove', k:['living','wall'], tags:['Outdoor Living Spaces'], ex:'This customer\'s garden beds had seen better days. Old ground cover and vegetation had taken over, rocks were…', img:'wall-garden.jpg', alt:'A new garden wall and stone bed', x:462, y:410},
+    {t:'New Paver Patio Installation in Cottage Grove', area:'Cottage Grove', k:['patio'], tags:['Paver Patios'], ex:'A perfect outdoor space right at the doorstep. We took on a common challenge faced by…', img:'patio-cg.jpg', alt:'A new rectangular paver patio behind a home', x:428, y:442},
+    {t:'Paver Patio Installation in St Paul Park, MN', area:'St Paul Park', k:['patio'], tags:['Paver Patios','Hardscape Design and Build'], ex:'The goal was to connect a new home addition to the older portion of the house with one continuous patio - spanning…', img:'patio-spp.jpg', alt:'A paver patio with new steps at a back door', x:300, y:425},
+    {t:'Custom Patio Landscaping Design and Install in Cottage Grove', area:'Cottage Grove', k:['patio','living'], tags:['Paver Patios','Outdoor Living Spaces'], ex:'[Project summary from the project page]', img:'patio-oval.jpg', alt:'A rounded paver patio with a contrasting border', x:398, y:468}
+  ],
+  reviews: [
+    {real:true, name:'Annemarie Nemo', text:'There truly aren\'t enough good handymen and contracting companies out there so I was elated to discover Tyler. He was recommended by neighbors and I was hesitant, but his communication was prompt, very courteous demeanor, great prices, and high quality…'},
+    {name:'Mark D.', area:'Cottage Grove', text:'Tyler and his crew rebuilt the crumbling retaining wall along our driveway. They showed up when they said they would, kept the site clean, and the new wall looks fantastic. We have already recommended them to two neighbors.'},
+    {name:'Jenna R.', area:'Woodbury', text:'Our new paver patio has completely changed how we use the backyard. Tyler walked us through every option, the price was fair, and the finished patio is even better than we pictured.'}
+  ]
+};
+const G_ICON = '<svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#4285F4" d="M45 24.5c0-1.6-.1-3.1-.4-4.5H24v8.5h11.8a10 10 0 0 1-4.4 6.6v5.5h7.1c4.2-3.8 6.5-9.5 6.5-16.1z"/><path fill="#34A853" d="M24 46c5.9 0 10.9-2 14.5-5.4l-7.1-5.5c-2 1.3-4.5 2.1-7.4 2.1-5.7 0-10.5-3.8-12.2-9H4.5v5.7A22 22 0 0 0 24 46z"/><path fill="#FBBC05" d="M11.8 28.2a13 13 0 0 1 0-8.4v-5.7H4.5a22 22 0 0 0 0 19.8z"/><path fill="#EA4335" d="M24 10.8c3.2 0 6.1 1.1 8.4 3.3l6.3-6.3A22 22 0 0 0 4.5 14.1l7.3 5.7c1.7-5.2 6.5-9 12.2-9z"/></svg>';
+const STARS = '<span class="stars" aria-label="5 out of 5 stars">★★★★★</span>';
+const esc = s => s.replace(/&/g,'&amp;');
+const media = (o, cls) => o.img ? '<img src="../img/'+o.img+'" alt="'+(o.alt||'')+'" loading="lazy"'+(cls?' class="'+cls+'"':'')+'>' : '<div class="ph" role="img" aria-label="Placeholder: '+o.ph+'"><span>['+o.ph+']</span></div>';
+function reviewHTML(r, cls){
+  return '<article class="review'+(r.real?' real':'')+(cls?' '+cls:'')+'">'+STARS+'<p>“'+r.text+'”</p><span class="who">'+G_ICON+'<span><b>'+r.name+'</b>'+(r.real?'<small>Google review</small>':'<small>'+r.area+' · <i class="sample">Sample review</i></small>')+'</span></span></article>';
+}
+function mapSVG(p){
   const roads=['M0 288L600 282','M70 60C200 52 400 60 470 110C510 150 492 250 476 330','M150 0C152 120 148 220 160 290','M0 175L470 168','M150 400C250 380 380 390 476 330','M200 300C280 340 360 400 430 500'];
-  const map=document.getElementById('map'), card=document.getElementById('pcard');
-  map.innerHTML='<svg viewBox="0 0 600 500" aria-hidden="true"><rect width="600" height="500" fill="#E9EEEC"/>'+
-    '<g fill="#D9E7D1"><path d="M20 60C60 30 110 40 120 80S80 150 40 140 0 90 20 60Z"/><path d="M380 30C430 10 500 40 495 85S430 140 395 120 350 50 380 30Z"/><path d="M440 330C490 310 540 340 530 390S470 440 440 420 400 350 440 330Z"/></g>'+
-    '<g fill="#BFE2EE"><path d="M282 96C300 78 342 80 352 102S344 148 318 152 268 128 282 96Z"/><ellipse cx="200" cy="145" rx="14" ry="9"/></g>'+
-    '<g fill="none" stroke="#BFE2EE" stroke-linecap="round"><path stroke-width="14" d="M0 215C50 230 90 285 135 292C180 300 205 350 245 395C290 445 340 470 400 500"/><path stroke-width="11" d="M590 0C578 80 598 160 584 240C572 320 594 400 580 500"/></g>'+
-    '<g fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round">'+roads.map(d=>'<path d="'+d+'"/>').join('')+'</g>'+
-    '<g font-family="DM Mono,monospace" font-size="11" fill="#8A9599"><text x="62" y="262">ST. PAUL</text><text x="150" y="350" transform="rotate(48 150 350)">MISSISSIPPI RIVER</text><text x="566" y="210" transform="rotate(-90 566 210)">ST. CROIX RIVER</text></g></svg>'+
-    '<p class="map-note">Illustrative map · generalized locations</p>';
-  const P=[
-    {area:'North Oaks',type:'Boulder wall',x:140,y:72},
-    {area:'White Bear Lake',type:'Excavation & drainage',x:258,y:112,img:'exc-grade.jpg',alt:'Excavation and grading on an open site'},
-    {area:'Dellwood',type:'Boulder wall',x:382,y:74},
-    {area:'Woodbury',type:'Excavation & drainage',x:392,y:318,img:'exc-pool.jpg',alt:'Excavation underway beside a backyard pool'},
-    {area:'Cottage Grove',type:'Excavation & drainage',x:432,y:432,img:'clearing.jpg',alt:'A cleared and graded site'}
-  ];
+  const towns=[['WOODBURY',405,345],['COTTAGE GROVE',360,492],['ST. PAUL',40,246],['ST PAUL PARK',232,448],['MAPLEWOOD',170,200],['OAKDALE',330,205],['LAKE ELMO',420,190],['WHITE BEAR LAKE',250,72],['MAHTOMEDI',360,118],['AFTON',520,350]];
+  return '<svg viewBox="0 0 600 500" aria-hidden="true"><rect width="600" height="500" fill="'+p.land+'"/>'+
+  '<g fill="'+p.park+'"><path d="M20 60C60 30 110 40 120 80S80 150 40 140 0 90 20 60Z"/><path d="M380 30C430 10 500 40 495 85S430 140 395 120 350 50 380 30Z"/><path d="M440 330C490 310 540 340 530 390S470 440 440 420 400 350 440 330Z"/><path d="M60 380C100 360 140 380 135 420S90 470 60 455 30 400 60 380Z"/></g>'+
+  '<g fill="'+p.water+'"><path d="M282 96C300 78 342 80 352 102S344 148 318 152 268 128 282 96Z"/><ellipse cx="200" cy="145" rx="14" ry="9"/><ellipse cx="410" cy="250" rx="12" ry="8"/></g>'+
+  '<g fill="none" stroke="'+p.water+'" stroke-linecap="round"><path stroke-width="14" d="M0 215C50 230 90 285 135 292C180 300 205 350 245 395C290 445 340 470 400 500"/><path stroke-width="11" d="M590 0C578 80 598 160 584 240C572 320 594 400 580 500"/></g>'+
+  '<g fill="none" stroke-linecap="round"><g stroke="'+p.casing+'" stroke-width="9">'+roads.map(d=>'<path d="'+d+'"/>').join('')+'</g><g stroke="'+p.road+'" stroke-width="5.5">'+roads.map(d=>'<path d="'+d+'"/>').join('')+'</g></g>'+
+  '<g font-family="'+p.font+'" font-size="10" font-weight="700" fill="'+p.label+'" letter-spacing=".08em">'+towns.map(t=>'<text x="'+t[1]+'" y="'+t[2]+'">'+t[0]+'</text>').join('')+'</g></svg>'+
+  '<p class="map-note">Illustrative map · generalized locations</p>';
+}
+
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.getElementById('area-list').innerHTML = GCO.areas.map((a,i)=>'<li><b>'+String(i+1).padStart(2,'0')+'.</b><span>'+a+', MN</span></li>').join('');
+  document.getElementById('f-areas').innerHTML = GCO.areas.slice(0,6).map(a=>'<li>'+a+'</li>').join('');
+  document.getElementById('reviews-list').innerHTML = GCO.reviews.map(r=>reviewHTML(r)).join('');
+
+  const S = GCO.services, featured = ['paver-patios','retaining-walls','outdoor-living'];
+  const feat = featured.map(id=>S.find(s=>s.id===id));
+  const featImg = {'retaining-walls':{img:'wall-garden2.jpg',alt:'A curved block retaining wall above a stone garden bed'}};
+  document.getElementById('stack').innerHTML = feat.map((s,i)=>
+    '<article class="scard" id="'+s.id+'"><div class="tx"><div><p class="mono">0'+(i+1)+' / '+s.t+'</p><h3>'+s.t+'</h3><p>'+s.d+'</p></div><a class="btn '+(i===0?'btn-dark':'btn-cyan')+'" href="#quote" style="width:fit-content">Request a Quote</a></div><div class="im">'+media(featImg[s.id]||s)+'</div></article>').join('');
+  document.getElementById('mini').innerHTML = S.filter(s=>!featured.includes(s.id)).map(s=>
+    '<a id="'+s.id+'" href="#quote"><div class="im">'+media(s)+'</div><h3>'+s.t+'</h3><p>'+s.d+'</p></a>').join('');
+
+  const map=document.getElementById('map'), card=document.getElementById('pcard'), P=GCO.projects;
+  map.innerHTML = mapSVG({land:'#E9EEEC',park:'#D9E7D1',water:'#BFE2EE',casing:'#E9EEEC',road:'#fff',label:'#8A9599',font:'DM Mono,monospace'});
   const pins=P.map((p,i)=>{const b=document.createElement('button');b.className='pin';b.style.left=(p.x/6)+'%';b.style.top=(p.y/5)+'%';
-    b.setAttribute('aria-label','Sample project, '+p.type+', '+p.area+' area');b.setAttribute('aria-pressed','false');
+    b.setAttribute('aria-label',p.t);b.setAttribute('aria-pressed','false');
     b.innerHTML='<svg viewBox="0 0 38 44" aria-hidden="true"><path d="M19 43S4 28 4 17a15 15 0 0 1 30 0c0 11-15 26-15 26z" fill="#1F2324"/><circle class="dot" cx="19" cy="17" r="6" fill="#fff"/></svg><span class="tip">'+p.area+'</span>';
     b.addEventListener('click',()=>select(i));map.appendChild(b);return b;});
-  function select(i){const p=P[i];pins.forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)));
-    const media=p.img?'<img src="../img/'+p.img+'" alt="'+p.alt+'">':'<div class="ph" role="img" aria-label="Placeholder for a boulder wall project photo"><span>[Boulder wall project photo]</span></div>';
-    card.innerHTML='<div class="im">'+media+'</div><div class="tx"><p class="mono" style="margin:0">'+p.type.replace('&','&amp;')+'</p><h3>[Sample project] · '+p.area+' area</h3><dl class="pso"><div><dt>Problem</dt><dd>[Sample project] One line on the site problem.</dd></div><div><dt>Solution</dt><dd>[Sample project] One line on the work done.</dd></div><div><dt>Outcome</dt><dd>[Sample project] One line on the result.</dd></div></dl></div>';}
-  select(0);
+  let cur=0;
+  function select(i){cur=(i+P.length)%P.length;const p=P[cur];pins.forEach((b,j)=>b.setAttribute('aria-pressed',String(cur===j)));
+    const im = p.before ? '<div class="ba"><figure><img src="../img/'+p.before+'" alt="The damaged wall before the rebuild"><figcaption>Before</figcaption></figure><figure><img src="../img/'+p.img+'" alt="'+p.alt+'"><figcaption>After</figcaption></figure></div>' : media(p);
+    card.innerHTML='<div class="im">'+im+'</div><div class="tx"><div class="tags">'+p.tags.map(t=>'<span class="tag">'+t+'</span>').join('')+'</div><h3>'+p.t+'</h3><p class="ex">'+p.ex+'</p><span class="plink">Read the full project →</span></div><div class="pnav"><button type="button" aria-label="Previous project" data-d="-1">←</button><button type="button" aria-label="Next project" data-d="1">→</button><span>'+(cur+1)+' / '+P.length+'</span></div>';
+    card.querySelectorAll('.pnav button').forEach(b=>b.addEventListener('click',()=>select(cur+ +b.dataset.d)));}
+  select(1);
 
   /* full-screen menu */
   const fsm=document.getElementById('fsm'),openBtn=document.getElementById('menu-open'),closeBtn=document.getElementById('menu-close'),main=document.getElementById('main');
