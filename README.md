@@ -1,33 +1,29 @@
-# Grey Cloud Outdoors homepage concepts
+# Grey Cloud Outdoors homepage concept
 
-Three homepage design options for Grey Cloud Outdoors, a family-owned hardscape company in the Twin Cities, built as client presentation mockups. Each option is a single self-contained HTML file with no build step.
-
-| Option | Feel | Features |
-| --- | --- | --- |
-| [A · Granite Minimal](a/index.html) | Quiet, editorial, lots of white space | Premium typography, entrance animations, hover effects, sticky CTA |
-| [B · Earth & Depth](b/index.html) | Rich, layered, cinematic | Hero video placeholder, layered parallax photos, sticky stacking cards, full-screen menu |
-| [C · Project Story](c/index.html) | Minimal, premium, map-led | Built to the boulder wall and drainage copy brief: trust strip, two services, filterable project map, video testimonials, five-step process, SEO title, meta and schema |
+Homepage design concept for Grey Cloud Outdoors, a boulder retaining wall and excavation contractor in the Twin Cities east metro. It's a client presentation mockup: one self-contained HTML file (`index.html`) with no build step, plus the photos in `img/`.
 
 ## Viewing
 
-Open `index.html` (or any `a/`, `b/`, `c/` page) in a browser. The pages load fonts from Google Fonts, so they need an internet connection for the intended typography.
+Open `index.html` in a browser. Fonts load from Google Fonts, so the intended typography needs an internet connection.
 
-## Assets
+## Page sections
 
-Photos and the logo in `img/` come from the client's current site. Spots without a suitable photo use labeled placeholders, such as `[Boulder wall project photo]`.
+Header → Hero → Trust strip → Services (2 cards) → Project map → Service area map → Reviews and videos → Process (5 steps) → About → Quote form → Footer.
 
-## Content
-
-Option C follows the newer copy brief (boulder retaining walls and excavation & drainage only), with its SEO title, meta description, one H1 and LandscapingBusiness JSON-LD. Options A and B still use the copy below.
-
-
-The pages use the copy, services, project titles and photos from the client's current site (greycloudoutdoors.com): paver patios, outdoor fire features, retaining walls, hardscape design and build, outdoor living spaces, land clearing and excavation.
+- **Project map:** filterable pins (All / Boulder Walls / Excavation & Drainage). Each pin opens a Problem / Solution / Outcome card.
+- **Service area map:** drawn from Natural Earth map data (rivers, interstates, state line). The east-metro service area is shaded, with the five cities as pins linked to their future city pages. Hovering a city in the list highlights its pin.
+- **SEO:** the title tag, meta description, one H1 and LandscapingBusiness JSON-LD schema follow the copy brief.
 
 ## Open items for review
 
-- Two of the three reviews are sample text, labeled "Sample review". The first review (Annemarie Nemo) is quoted from the live site.
-- Project photos are the closest matches from the client's homepage, not always the exact project shown.
-- The Outdoor Fire Features photo and the custom patio project summary are placeholders.
-- The service area list is based on the cities on the client's project map. Confirm with the client.
-- Option B's hero video needs real footage. The page shows a still photo until then.
-- Option C placeholders: [Phone] in the brief (the live site's (651) 321-3439 is used for now), [Address], [City] for the base city and each project, [Logo URL] in the schema, [Reviewer] for the third review, project notes, wall project photos, the hero photo and the two testimonial videos.
+- The phone number is (651) 321-3439 from the live site. The brief has [Phone].
+- Placeholders still to fill:
+  - [Address].
+  - [City] for the base city and each project.
+  - [Logo URL] in the schema.
+  - [Reviewer] for the third review.
+  - "[From project notes]" in the project cards.
+  - Photos for the wall projects, the hero photo and the two testimonial videos.
+- The service area shape on the map is approximate. Confirm it with the client.
+- Two quoted reviews mention Tyler by name. They're kept word for word.
+- The About photo's trailer reads "Paver Patios", which doesn't match the two-service focus.
