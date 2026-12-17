@@ -14,16 +14,17 @@ Header → Hero → Trust strip → Services (2 cards) → Project map → Servi
 - **Service area map:** drawn from Natural Earth map data (rivers, interstates, state line). The east-metro service area is shaded, with the five cities as pins linked to their future city pages. Hovering a city in the list highlights its pin.
 - **SEO:** the title tag, meta description, one H1 and LandscapingBusiness JSON-LD schema follow the copy brief.
 
-## Open items for review
+## Notes for review
 
-- The phone number is (651) 321-3439 from the live site. The brief has [Phone].
-- Placeholders still to fill:
-  - [Address].
-  - [City] for the base city and each project.
-  - [Logo URL] in the schema.
-  - [Reviewer] for the third review.
-  - "[From project notes]" in the project cards.
-  - Photos for the wall projects, the hero photo and the two testimonial videos.
-- The service area shape on the map is approximate. Confirm it with the client.
-- Two quoted reviews mention Tyler by name. They're kept word for word.
-- The About photo's trailer reads "Paver Patios", which doesn't match the two-service focus.
+All placeholders are filled. These details were filled in for the mockup and should be confirmed with the client before launch:
+
+- Phone (651) 321-3439, from the live site.
+- Business base listed as Woodbury, MN, with no street address in the footer or schema.
+- Project cities and the Problem / Solution / Outcome lines on the project map.
+- The reviewer name "Mark R." on the third review. The quote itself is from Google.
+- Which video testimonial is from Cottage Grove and which is from Woodbury.
+- The service area shape on the map.
+
+Also check:
+- The excavation photo shows the yard sign "Guaranteed to do the job right."
+- The About photo's trailer reads "Paver Patios."
