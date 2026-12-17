@@ -6,7 +6,7 @@ Three homepage design options for Grey Cloud Outdoors, a family-owned hardscape 
 | --- | --- | --- |
 | [A · Granite Minimal](a/index.html) | Quiet, editorial, lots of white space | Premium typography, entrance animations, hover effects, sticky CTA |
 | [B · Earth & Depth](b/index.html) | Rich, layered, cinematic | Hero video placeholder, layered parallax photos, sticky stacking cards, full-screen menu |
-| [C · Project Story](c/index.html) | Hands-on, guided, map-led | Five-step project timeline, filterable project map, clickable service area chips, sticky CTA |
+| [C · Project Story](c/index.html) | Minimal, premium, map-led | Built to the boulder wall and drainage copy brief: trust strip, two services, filterable project map, video testimonials, five-step process, SEO title, meta and schema |
 
 ## Viewing
 
@@ -18,6 +18,9 @@ Photos and the logo in `img/` come from the client's current site. Spots without
 
 ## Content
 
+Option C follows the newer copy brief (boulder retaining walls and excavation & drainage only), with its SEO title, meta description, one H1 and LandscapingBusiness JSON-LD. Options A and B still use the copy below.
+
+
 The pages use the copy, services, project titles and photos from the client's current site (greycloudoutdoors.com): paver patios, outdoor fire features, retaining walls, hardscape design and build, outdoor living spaces, land clearing and excavation.
 
 ## Open items for review
@@ -27,3 +30,4 @@ The pages use the copy, services, project titles and photos from the client's cu
 - The Outdoor Fire Features photo and the custom patio project summary are placeholders.
 - The service area list is based on the cities on the client's project map. Confirm with the client.
 - Option B's hero video needs real footage. The page shows a still photo until then.
+- Option C placeholders: [Phone] in the brief (the live site's (651) 321-3439 is used for now), [Address], [City] for the base city and each project, [Logo URL] in the schema, [Reviewer] for the third review, project notes, wall project photos, the hero photo and the two testimonial videos.
