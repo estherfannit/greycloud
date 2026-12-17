@@ -8,7 +8,7 @@ Open `index.html` in a browser. Fonts load from Google Fonts, so the intended ty
 
 ## Page sections
 
-Header → Hero → Trust strip → Services (2 cards) → Project map → Areas We Serve map → Reviews and videos → Process (5 steps) → About → Quote form → Footer.
+Header (floating pill) → Hero with trust line → Services (2 cards) → Project map → Areas We Serve map → Reviews, videos and credential badges → Process (5 steps) → About → Quote form → Footer.
 
 - **Project map:** filterable pins (All / Boulder Walls / Excavation & Drainage). Each pin opens a Problem / Solution / Outcome card.
 - **Service area map:** drawn from Natural Earth map data (rivers, interstates, state line). The east-metro service area is shaded, with the five cities as pins linked to their future city pages. Hovering a city in the list highlights its pin.
@@ -19,6 +19,7 @@ Header → Hero → Trust strip → Services (2 cards) → Project map → Areas
 All placeholders are filled. These details were filled in for the mockup and should be confirmed with the client before launch:
 
 - Phone (651) 321-3439, from the live site (the brief has [Phone]).
+- The Unilock badge is a text stand-in until the official Unilock Authorized Contractor logo file is supplied.
 - Business base listed as Woodbury, MN, with no street address in the footer or schema.
 - Project cities and the Problem / Solution / Outcome lines on the project map.
 - The reviewer name "Mark R." on the third review. The quote itself is from Google.
