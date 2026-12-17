@@ -4,28 +4,24 @@ Homepage design concept for Grey Cloud Outdoors, a boulder retaining wall and ex
 
 ## Viewing
 
-Open `index.html` in a browser. Fonts load from Google Fonts, so the intended typography needs an internet connection.
+Open `index.html` in a browser. Fonts load from Google Fonts and map tiles from CARTO (OpenStreetMap data), so both need an internet connection. If the tiles can't load, the map falls back to a bundled east metro base map (`img/basemap.svg`, from Natural Earth data).
 
 ## Page sections
 
-Header (floating pill) → Hero with trust line → Services (2 cards) → Project map → Areas We Serve map → Reviews, videos and credential badges → Process (5 steps) → About → Quote form → Footer.
+Solid sticky header → Hero with trust line and Google rating → Services (2) → Project map with Areas We Serve → Reviews and videos → Process (5 steps) → About → Quote form → Footer.
 
-- **Project map:** filterable pins (All / Boulder Walls / Excavation & Drainage). Each pin opens a Problem / Solution / Outcome card.
-- **Service area map:** drawn from Natural Earth map data (rivers, interstates, state line). The east-metro service area is shaded, with the five cities as pins linked to their future city pages. Hovering a city in the list highlights its pin.
-- **SEO:** the title tag, meta description, one H1 and LandscapingBusiness JSON-LD schema follow the copy brief.
+- **Design:** flat, full-width sections with straight edges; rounded corners only on buttons and photos. One primary button style (cyan) and one secondary (outlined).
+- **Map:** Leaflet (inlined, no API key) with the service area shaded and project pins at city-level locations. Pins open the Problem / Solution / Outcome card; filters for All / Boulder Walls / Excavation & Drainage. The five towns are listed beside the map and link to their future city pages. A Google Maps or Mapbox base map can be swapped in later with an API key.
+- **SEO:** title tag, meta description, one H1 and LandscapingBusiness JSON-LD schema follow the copy brief.
 
 ## Notes for review
 
-All placeholders are filled. These details were filled in for the mockup and should be confirmed with the client before launch:
+Filled in for the mockup; confirm with the client before launch:
 
-- Phone (651) 321-3439, from the live site (the brief has [Phone]).
-- The Unilock badge is a text stand-in until the official Unilock Authorized Contractor logo file is supplied.
-- Business base listed as Woodbury, MN, with no street address in the footer or schema.
-- Project cities and the Problem / Solution / Outcome lines on the project map.
-- The reviewer name "Mark R." on the third review. The quote itself is from Google.
+- Phone (651) 321-3439, from the live site.
+- Base listed as Woodbury, MN, with no street address.
+- Project cities and the Problem / Solution / Outcome lines.
+- The reviewer name "Mark R." on the third review (the quote itself is from Google).
 - Which video testimonial is from Cottage Grove and which is from Woodbury.
 - The service area shape on the map.
-
-Also check:
-- The excavation photo shows the yard sign "Guaranteed to do the job right."
-- The About photo's trailer reads "Paver Patios."
+- The Unilock Authorized Contractor badge is removed until the official logo file is supplied.
