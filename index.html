@@ -80,15 +80,11 @@ h1,h2,h3{font-family:var(--display);font-weight:800;letter-spacing:-.03em;margin
 .nav-bar .btn{min-height:46px;padding:0 20px}
 
 /* hero */
-.hero{position:relative;margin:12px 12px 0;min-height:min(880px,calc(100svh - 24px));display:flex;flex-direction:column;justify-content:center;text-align:left;color:#fff;isolation:isolate;padding:150px var(--pad) 140px;border-radius:var(--r);overflow:hidden}
+.hero{position:relative;margin:0;min-height:100svh;display:flex;flex-direction:column;justify-content:center;text-align:left;color:#fff;isolation:isolate;padding:150px var(--pad) 140px;border-radius:0;overflow:hidden}
 .hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(8,12,13,.78) 0%,rgba(8,12,13,.6) 34%,rgba(8,12,13,.18) 66%,rgba(8,12,13,.05) 100%),linear-gradient(180deg,rgba(8,12,13,.25),transparent 30%,transparent 70%,rgba(8,12,13,.35))}
-.hero h1{color:#fff;font-size:clamp(2.5rem,5.4vw,5rem);line-height:1;letter-spacing:-.04em;max-width:12ch;margin:0 0 22px;text-wrap:balance;text-shadow:0 2px 30px rgba(0,0,0,.25)}
-.hero p{max-width:50ch;margin:0 0 34px;font-size:1.12rem;color:#F1F6F7;text-shadow:0 1px 14px rgba(0,0,0,.35);text-wrap:pretty}
+.hero h1{color:#fff;font-size:clamp(2.8rem,7vw,6.6rem);line-height:.96;letter-spacing:-.045em;max-width:12ch;margin:0 0 26px;text-wrap:balance;text-shadow:0 2px 30px rgba(0,0,0,.25)}
+.hero p{max-width:46ch;margin:0 0 38px;font-size:clamp(1.15rem,1.5vw,1.4rem);line-height:1.55;color:#F1F6F7;text-shadow:0 1px 14px rgba(0,0,0,.35);text-wrap:pretty}
 .ctas{display:flex;gap:10px;flex-wrap:wrap;justify-content:flex-start}
-.badge{display:inline-flex;align-items:center;gap:12px;margin-top:36px;background:rgba(255,255,255,.95);color:var(--ink);border-radius:999px;padding:8px 18px 8px 8px;font:600 .88rem/1.2 var(--sans);text-decoration:none}
-.badge .g{width:34px;height:34px;border-radius:50%;background:#fff;border:1px solid var(--line);display:grid;place-items:center}
-.badge .g svg{width:18px;height:18px}
-.badge b{font:800 1.05rem/1 var(--display)}
 .photo-note{position:absolute;right:18px;bottom:66px;font:500 .7rem/1 var(--sans);color:#DCE5E7;background:rgba(0,0,0,.45);padding:7px 10px;border-radius:999px}
 
 /* trust strip */
@@ -361,15 +357,14 @@ body.menu-open{overflow:hidden}
   .nav-bar.scrolled{top:10px}
   .logo img{height:38px}
   .nav-cta .btn{display:none}
-  .hero{margin:8px 8px 0;padding:120px 18px 96px;border-radius:20px;min-height:min(760px,100svh)}
+  .hero{margin:0;padding:120px 18px 104px;border-radius:0;min-height:100svh}
   .hero::after{background:linear-gradient(180deg,rgba(8,12,13,.45) 0%,rgba(8,12,13,.55) 50%,rgba(8,12,13,.75) 100%)}
   .hero-bg > img{object-position:70% 50%}
   .ctas{width:100%}
   .mapsec,.process{margin:0 8px}
   .sa{margin:12px 8px 0}
-  .hero h1{font-size:clamp(2.1rem,10.4vw,3rem)}
-  .badge{flex-wrap:wrap;justify-content:flex-start;gap:6px 10px;margin-top:28px;background:none;color:#fff;padding:0;font-size:.86rem;text-shadow:0 1px 10px rgba(0,0,0,.4)}
-  .badge .g{width:30px;height:30px;border:0}
+  .hero h1{font-size:clamp(2.4rem,12vw,3.5rem)}
+  .hero p{font-size:1.08rem}
   .about-stack{padding:0 20px 36px 0}
   .menu-links a{font-size:clamp(1.75rem,9vw,2.6rem)}
   .menu-contact .btn{flex:1 1 100%}
@@ -455,7 +450,6 @@ body.menu-open{overflow:hidden}
     <h1 id="hero-title">Boulder Retaining Walls, Built to Last</h1>
     <p>We design and build natural stone walls and drainage solutions that stand up to Minnesota winters, steep slopes and heavy rain. Serving Woodbury and the Twin Cities east metro.</p>
     <div class="ctas"><a class="btn btn-cyan" href="#quote">Request a Quote</a><a class="btn btn-glass" href="#projects">View Our Projects</a></div>
-    <a class="badge" href="#reviews"><span class="g" id="g1"></span><span><b>4.9</b> <span class="stars" aria-hidden="true">★★★★★</span></span><span>63 five-star Google reviews</span></a>
     </div>
   </section>
 
@@ -593,7 +587,7 @@ body.menu-open{overflow:hidden}
   document.documentElement.classList.add('js');
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const G = '<svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#4285F4" d="M45 24.5c0-1.6-.1-3.1-.4-4.5H24v8.5h11.8a10 10 0 0 1-4.4 6.6v5.5h7.1c4.2-3.8 6.5-9.5 6.5-16.1z"/><path fill="#34A853" d="M24 46c5.9 0 10.9-2 14.5-5.4l-7.1-5.5c-2 1.3-4.5 2.1-7.4 2.1-5.7 0-10.5-3.8-12.2-9H4.5v5.7A22 22 0 0 0 24 46z"/><path fill="#FBBC05" d="M11.8 28.2a13 13 0 0 1 0-8.4v-5.7H4.5a22 22 0 0 0 0 19.8z"/><path fill="#EA4335" d="M24 10.8c3.2 0 6.1 1.1 8.4 3.3l6.3-6.3A22 22 0 0 0 4.5 14.1l7.3 5.7c1.7-5.2 6.5-9 12.2-9z"/></svg>';
-  document.getElementById('g1').innerHTML = G; document.getElementById('g2').innerHTML = G;
+  document.getElementById('g2').innerHTML = G;
 
   /* service areas */
   const AREAS = [['Woodbury','/woodbury-mn/'],['Cottage Grove','/cottage-grove-mn/'],['White Bear Lake','/white-bear-lake-mn/'],['Dellwood','/dellwood-mn/'],['North Oaks','/north-oaks-mn/']];
