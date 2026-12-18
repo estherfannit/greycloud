@@ -89,10 +89,8 @@ h1,h2,h3{font-family:var(--display);font-weight:800;letter-spacing:-.03em;margin
 
 /* trust strip */
 .trust{position:relative;z-index:3;margin:-52px auto 0;width:min(1120px,100% - 64px);background:#fff;border-radius:22px;box-shadow:0 30px 60px -34px rgba(18,86,99,.55);display:grid;grid-template-columns:repeat(4,minmax(0,1fr));padding:8px}
-.trust-item{display:flex;align-items:center;gap:12px;padding:16px 18px;font:600 .94rem/1.3 var(--sans);color:var(--ink)}
+.trust-item{display:flex;align-items:center;justify-content:center;text-align:center;gap:12px;padding:22px 18px;font:600 .94rem/1.3 var(--sans);color:var(--ink)}
 .trust-item + .trust-item{border-left:1px solid var(--line)}
-.trust i{flex:none;width:40px;height:40px;border-radius:50%;background:var(--cloud);display:grid;place-items:center;color:var(--teal)}
-.trust svg{width:19px;height:19px}
 
 section{padding:clamp(76px,9vw,120px) var(--pad)}
 .center{text-align:center;max-width:780px;margin:0 auto 52px}
@@ -160,7 +158,7 @@ dl.pso{margin:0;display:grid;gap:9px}
 
 /* reviews */
 .creds{list-style:none;margin:16px 0 0;padding:0;display:flex;justify-content:center;gap:16px}
-.creds li{display:flex;align-items:center;gap:16px;background:var(--stone);border-radius:22px;padding:20px 22px;font-size:.9rem;color:var(--muted)}
+.creds li{display:flex;align-items:center;gap:16px;background:var(--stone);border-radius:22px;padding:20px 22px;min-height:104px;font-size:.9rem;color:var(--muted)}
 .creds b{display:block;color:var(--ink);font-size:1rem;margin-bottom:2px}
 .creds .cl{flex:none;width:64px;height:64px;border-radius:16px;background:#fff;border:1px solid var(--line);display:grid;place-items:center;color:var(--teal)}
 .creds .cl svg{width:30px;height:30px}
@@ -178,9 +176,19 @@ dl.pso{margin:0;display:grid;gap:9px}
 .video .vl{position:absolute;z-index:1;left:18px;bottom:16px;display:flex;align-items:center;gap:8px;font:600 .9rem/1 var(--sans)}
 .video .vl svg{width:16px;height:16px;color:var(--cyan)}
 .video .tag{position:absolute;right:16px;top:14px;font:500 .7rem/1 var(--sans);color:#B3C0C3}
-.reviews{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
-.review{background:var(--stone);border:0;border-radius:var(--r);padding:28px;display:flex;flex-direction:column;justify-content:space-between;gap:22px;transition:transform .3s,box-shadow .3s}
-.review:hover{transform:translateY(-5px);box-shadow:0 24px 40px -28px rgba(18,86,99,.6)}
+.reviews{position:relative;margin:28px calc(-1 * var(--pad)) 0;padding:14px 0 34px;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.rv-track{display:flex;gap:20px;width:max-content;animation:rv-marquee 46s linear infinite}
+.reviews:hover .rv-track,.reviews:focus-within .rv-track,.reviews.paused .rv-track{animation-play-state:paused}
+@keyframes rv-marquee{to{transform:translateX(calc(-50% - 10px))}}
+.rv-track .review{width:min(440px,82vw);flex:none}
+.review:nth-child(3n+2){margin-top:26px}
+.review blockquote::before{content:"“" / "";display:block;font:800 4.2rem/.6 var(--display);color:var(--cyan);margin:14px 0 4px}
+.rv-ctl{display:flex;justify-content:center;margin-top:4px}
+.rv-pause{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--charcoal);font:600 .85rem/1 var(--sans);cursor:pointer;transition:border-color .2s,background .2s}
+.rv-pause:hover{border-color:var(--teal);background:var(--stone)}
+.rv-pause svg{width:14px;height:14px}
+.review{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:28px;box-shadow:0 24px 44px -34px rgba(18,86,99,.55);display:flex;flex-direction:column;justify-content:space-between;gap:22px;transition:transform .3s,box-shadow .3s}
+.review:hover{transform:translateY(-6px) rotate(-.6deg);border-color:var(--cyan);box-shadow:0 30px 50px -30px rgba(18,86,99,.7)}
 .review blockquote{margin:0;font:600 1.08rem/1.5 var(--sans);color:var(--ink)}
 .review .who{display:flex;align-items:center;gap:12px}
 .review .who svg{width:34px;height:34px;padding:7px;border-radius:50%;background:var(--paper);border:1px solid var(--line);flex:none}
@@ -208,8 +216,7 @@ dl.pso{margin:0;display:grid;gap:9px}
 .about-photo .cap b{display:block;font:800 1.6rem/1 var(--display)}
 .about p{color:var(--muted);margin:18px 0 0;font-size:1.04rem}
 .facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:28px}
-.facts div{background:var(--stone);border:0;border-radius:16px;padding:16px;font:600 .88rem/1.35 var(--sans);color:var(--ink)}
-.facts svg{width:22px;height:22px;color:var(--teal);display:block;margin-bottom:10px}
+.facts div{background:var(--stone);border:0;border-left:3px solid var(--cyan);border-radius:12px;padding:16px 18px;font:600 .88rem/1.35 var(--sans);color:var(--ink)}
 
 /* quote */
 .quote{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:16px;padding-top:0}
@@ -341,7 +348,7 @@ body.menu-open{overflow:hidden}
   .step button{flex-direction:row;text-align:left;align-items:flex-start;gap:18px;padding:8px 0}
   .step .n{width:56px;height:56px;flex:none;font-size:1.15rem}
   .step .line{margin:6px 0 0;max-width:none}
-  .reviews,.creds{grid-template-columns:1fr}
+  .creds{grid-template-columns:1fr}
   .fgrid{grid-template-columns:1fr 1fr}
 }
 @media(max-width:640px){
@@ -370,8 +377,7 @@ body.menu-open{overflow:hidden}
   .menu-contact .btn{flex:1 1 100%}
   .ctas .btn{flex:1}
   .trust{width:calc(100% - 40px);margin-top:-40px;padding:4px}
-  .trust-item{flex-direction:column;align-items:flex-start;gap:8px;padding:14px 12px;font-size:.84rem}
-  .trust i{width:34px;height:34px}
+  .trust-item{padding:16px 10px;font-size:.86rem}
   .videos,.facts{grid-template-columns:1fr}
   .mapsec,.process{margin:0;border-radius:22px}
   form{grid-template-columns:1fr}
@@ -403,6 +409,11 @@ body.menu-open{overflow:hidden}
   *,*::before,*::after{animation:none!important;transition:none!important}
   .js .rv{opacity:1;transform:none}
   .step .line{opacity:1;transform:none}
+  .rv-track{animation:none}
+  .reviews{overflow-x:auto;-webkit-mask-image:none;mask-image:none;padding-inline:var(--pad)}
+  .rv-track{margin:0 auto}
+  .rv-track .review[aria-hidden]{display:none}
+  .rv-ctl{display:none}
   .hero-bg,.hero-layer,.about-inset,.stack-card{transform:none!important;opacity:1!important;filter:none!important}
   .hero-bg > img,.menu-side img,.menu-links a{transform:none!important}
   .menu{clip-path:none!important}
@@ -448,13 +459,13 @@ body.menu-open{overflow:hidden}
     <div class="hero-bg"><img src="img/hero-retaining-wall.jpg" alt="Curved retaining wall holding back a wooded hillside on a residential property in Woodbury, MN" width="2400" height="1800" fetchpriority="high"></div>
     <div class="hero-layer">
     <h1 id="hero-title">Boulder Retaining Walls, Built to Last</h1>
-    <p>We design and build natural stone walls and drainage solutions that stand up to Minnesota winters, steep slopes and heavy rain. Serving Woodbury and the Twin Cities east metro.</p>
+    <p>Natural stone walls and drainage built for Minnesota winters. Serving Woodbury and the east metro.</p>
     <div class="ctas"><a class="btn btn-cyan" href="#quote">Request a Quote</a><a class="btn btn-glass" href="#projects">View Our Projects</a></div>
     </div>
   </section>
 
 
-  <div class="trust rv" role="list" aria-label="Why homeowners choose Grey Cloud Outdoors"><div class="trust-item" role="listitem"><i><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4 21c1-4.5 4.5-7 8-7s7 2.5 8 7" fill="none" stroke="currentColor" stroke-width="2"/></svg></i>Owner on site every day</div><div class="trust-item" role="listitem"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l4 4v14H7z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M10 12h5M10 16h5" stroke="currentColor" stroke-width="2"/></svg></i>Bids that don’t change</div><div class="trust-item" role="listitem"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></i>2-year warranty</div><div class="trust-item" role="listitem"><i><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 12.5l2.7 2.7L16 10" fill="none" stroke="currentColor" stroke-width="2"/></svg></i>Licensed &amp; insured</div></div>
+  <div class="trust rv" role="list" aria-label="Why homeowners choose Grey Cloud Outdoors"><div class="trust-item" role="listitem">Owner on site every day</div><div class="trust-item" role="listitem">Bids that don’t change</div><div class="trust-item" role="listitem">2-year warranty</div><div class="trust-item" role="listitem">Licensed &amp; insured</div></div>
 
   <section id="services" aria-labelledby="services-title">
     <div class="center rv">
@@ -513,10 +524,11 @@ body.menu-open{overflow:hidden}
       <button type="button" class="video rv" aria-label="Play video testimonial from a Cottage Grove homeowner"><img src="img/video-cottage-grove.jpg" alt="Retaining wall video testimonial from a Cottage Grove, MN homeowner" loading="lazy" width="1245" height="700"><span class="vl"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s-7-7.2-7-12a7 7 0 0 1 14 0c0 4.8-7 12-7 12z" fill="currentColor"/></svg>Video testimonial · Cottage Grove</span></button>
       <button type="button" class="video rv d1" aria-label="Play video testimonial from a Woodbury homeowner"><img src="img/video-woodbury.jpg" alt="Retaining wall video testimonial from a Woodbury, MN homeowner" loading="lazy" width="1245" height="700"><span class="vl"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s-7-7.2-7-12a7 7 0 0 1 14 0c0 4.8-7 12-7 12z" fill="currentColor"/></svg>Video testimonial · Woodbury</span></button>
     </div>
-    <div class="reviews" id="reviews-list"></div>
+    <div class="reviews" id="reviews-list" aria-label="Google reviews"></div>
+    <div class="rv-ctl"><button type="button" class="rv-pause" aria-pressed="false"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 3h3v10H4zM9 3h3v10H9z" fill="currentColor"/></svg><span>Pause reviews</span></button></div>
     <ul class="creds rv" aria-label="Credentials">
       <li><span class="cl" id="g2"></span><span><b>4.9 Google rating</b><span class="stars" aria-hidden="true">★★★★★</span> 63 five-star reviews</span></li>
-      <li><span class="cl"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M8.5 12l2.5 2.5L16 9.5" fill="none" stroke="currentColor" stroke-width="2"/></svg></span><span><b>2-year hardscape warranty</b>Backs every finished project</span></li>
+      <li class="plain"><span><b>2-year hardscape warranty</b>Backs every finished project</span></li>
       </ul>
   </section>
 
@@ -539,9 +551,9 @@ body.menu-open{overflow:hidden}
         <p>Grey Cloud Outdoors is an owner-run retaining wall and excavation company in the Twin Cities east metro. Our owner has spent 35 years building walls and moving earth, and he’s on site every day of every project.</p>
         <p>We keep our schedule small on purpose. That’s how every project gets the attention it deserves, from tricky boulder walls to steep, hard-to-reach sites. Based in Woodbury, MN.</p>
         <div class="facts">
-          <div><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4 21c1-4.5 4.5-7 8-7s7 2.5 8 7" fill="none" stroke="currentColor" stroke-width="2"/></svg>Owner on site every day</div>
-          <div><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4 10h16M9 3v4M15 3v4" stroke="currentColor" stroke-width="2"/></svg>A small schedule, on purpose</div>
-          <div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>2-year hardscape warranty</div>
+          <div>Owner on site every day</div>
+          <div>A small schedule, on purpose</div>
+          <div>2-year hardscape warranty</div>
         </div>
       </div>
     </div>
@@ -600,7 +612,12 @@ body.menu-open{overflow:hidden}
     ['Diane S.','Timber wall replacement','From the estimate to final project completion, the communication was seamless. Cleanup was excellent as promised.'],
     ['Mark R.','Retaining wall repair','Tyler had wonderful insight on solutions to alleviate strain on the wall and provided multiple options for approaching the fix.']
   ];
-  document.getElementById('reviews-list').innerHTML = R.map((r,i)=>'<article class="review rv'+(i?' d'+Math.min(i,2):'')+'"><span class="stars" aria-label="5 out of 5 stars">★★★★★</span><blockquote>“'+r[2]+'”</blockquote><div class="who">'+G+'<span><b>'+r[0]+'</b><small>'+r[1]+' · Google review</small></span></div></article>').join('');
+  const rvCard=(r,dup)=>'<article class="review"'+(dup?' aria-hidden="true"':'')+'><span class="stars" aria-label="5 out of 5 stars">★★★★★</span><blockquote>'+r[2]+'</blockquote><div class="who">'+G+'<span><b>'+r[0]+'</b><small>'+r[1]+' · Google review</small></span></div></article>';
+  const set=[...R,...R];
+  document.getElementById('reviews-list').innerHTML='<div class="rv-track">'+[...set,...set].map((r,i)=>rvCard(r,i>=R.length)).join('')+'</div>';
+  const rvBox=document.getElementById('reviews-list'), rvBtn=document.querySelector('.rv-pause');
+  rvBtn.addEventListener('click',()=>{const on=rvBox.classList.toggle('paused');rvBtn.setAttribute('aria-pressed',on);rvBtn.querySelector('span').textContent=on?'Play reviews':'Pause reviews';
+    rvBtn.querySelector('svg').innerHTML=on?'<path d="M5 3l8 5-8 5z" fill="currentColor"/>':'<path d="M4 3h3v10H4zM9 3h3v10H9z" fill="currentColor"/>';});
 
   /* project map */
   const P = [
