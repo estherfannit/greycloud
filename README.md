@@ -4,14 +4,14 @@ Homepage design concept for Grey Cloud Outdoors, a boulder retaining wall and ex
 
 ## Viewing
 
-Open `index.html` in a browser. Fonts load from Google Fonts and map tiles from CARTO (OpenStreetMap data), so both need an internet connection. If the tiles can't load, the map falls back to a bundled east metro base map (`img/basemap.svg`, from Natural Earth data).
+Open `index.html` in a browser. Fonts load from Google Fonts, so the intended typography needs an internet connection.
 
 ## Page sections
 
-Solid sticky header → Hero with trust line and Google rating → Services (2) → Project map with Areas We Serve → Reviews and videos → Process (5 steps) → About → Quote form → Footer.
+Header (floating pill) → Hero with trust line → Services (2 cards) → Project map → Areas We Serve map → Reviews, videos and Google rating → Process (5 steps) → About → Quote form → Footer.
 
-- **Design:** flat, full-width sections with straight edges; rounded corners only on buttons and photos. One primary button style (cyan) and one secondary (outlined).
-- **Map:** Leaflet (inlined, no API key) with the service area shaded and project pins at city-level locations. Pins open the Problem / Solution / Outcome card; filters for All / Boulder Walls / Excavation & Drainage. The five towns are listed beside the map and link to their future city pages. A Google Maps or Mapbox base map can be swapped in later with an API key.
+- **Project map:** filterable pins (All / Boulder Walls / Excavation & Drainage). Each pin opens a Problem / Solution / Outcome card.
+- **Service area map:** drawn from Natural Earth map data (rivers, interstates, state line), with the five cities linked to their future city pages.
 - **SEO:** title tag, meta description, one H1 and LandscapingBusiness JSON-LD schema follow the copy brief.
 
 ## Notes for review
