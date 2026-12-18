@@ -8,11 +8,12 @@ Open `index.html` in a browser. Fonts load from Google Fonts, so the intended ty
 
 ## Page sections
 
-Header (floating pill with a full-screen menu) → Layered hero with trust line → Services (2 cards) → Project map → Areas We Serve map → Reviews, videos and Google rating → Process (5 steps) → About → Quote form → Footer.
+Full-width header → Layered hero → Services (2 cards) → Project map → Areas We Serve map → Reviews, videos and Google rating → Process (5 steps) → About → Quote form → Footer.
 
 - **Project map:** filterable pins (All / Boulder Walls / Excavation & Drainage). Each pin opens a Problem / Solution / Outcome card.
 - **Service area map:** drawn from Natural Earth map data (rivers, interstates, state line), with the five cities linked to their future city pages.
-- **Full-screen menu:** opens from the Menu button on every screen size; on phones and tablets it replaces the inline links. Closes with Escape, the close button or any link.
+- **Header:** a clean full-width bar (logo, links, phone number, Request a Quote) that stays at the top and underlines the section in view.
+- **Full-screen menu:** on tablets and phones the links move into a full-screen menu opened from the Menu button. Closes with Escape, the close button or any link.
 - **Sticky call buttons:** on phones (portrait and landscape) a bottom bar keeps Request a Quote and Call Us in view; it steps aside while someone types in the form. On larger screens the header buttons stay in view.
 - **Layered design:** the hero photo and text move at different speeds on scroll, and the About section layers the owners photo, a jobsite photo and a patterned slab.
 - **SEO:** title tag, meta description, one H1 and LandscapingBusiness JSON-LD schema follow the copy brief.
